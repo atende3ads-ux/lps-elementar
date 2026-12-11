@@ -22,7 +22,7 @@
   --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
   --step-lead: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
   --step-head: clamp(1.625rem, 1rem + 2.7vw, 3.25rem);
-  --step-figure: clamp(5rem, 3rem + 9vw, 11rem);
+  --step-figure: clamp(4rem, 2.4rem + 6.4vw, 8rem);
 
   --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
   --font: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
@@ -179,7 +179,7 @@ h3 { font-size: var(--step-lead); font-weight: 600; line-height: 1.12; letter-sp
 .figures { margin-top: var(--sec); padding-block: clamp(48px, 6vw, 96px); }
 .figures-label { grid-column: 1 / -1; font-size: var(--step-lead); font-weight: 600; margin-bottom: 12px; }
 .figure { grid-column: span 4; }
-.figure b { display: block; font-size: var(--step-figure); font-weight: 600; line-height: 0.82; letter-spacing: -0.05em; color: var(--lime); }
+.figure b { display: block; font-size: var(--step-figure); font-weight: 600; line-height: 0.9; letter-spacing: -0.05em; color: var(--lime); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .figure span { display: block; margin-top: 18px; font-size: var(--step-lead); line-height: 1.2; max-width: 12em; }
 .figures .todo { grid-column: 1 / -1; justify-self: start; margin-top: 36px; }
 

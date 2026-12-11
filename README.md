@@ -21,5 +21,5 @@ As páginas têm `noindex, nofollow` e não aparecem em buscadores.
 
 - Confirmar o número de WhatsApp que recebe os leads (`assets/main.js`).
 - Ligar o formulário a um destino real; hoje ele só abre o WhatsApp.
-- Validar números e nomes de clientes marcados em âmbar nas páginas.
+- Validar com o cliente os números de experiência (vieram do site institucional elementarambiental.com) e os nomes de clientes marcados em âmbar.
 - Trocar as fotografias provisórias.

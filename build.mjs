@@ -15,6 +15,16 @@ const FOOTER = {
   addr: ["Rua 03, número 800, Edifício Office Tower, salas 104/105", "CEP 74115-050, Setor Oeste, Goiânia, Goiás"],
 };
 
+// Números do site institucional (elementarambiental.com), consultado em 11/12/2026:
+// fundação em 2018 (página "A Elementar") e contadores das páginas de serviço.
+// A copy previa rótulos por segmento ainda sem número; o cliente precisa validar.
+const FIGURES = [
+  ["8", "anos de atuação"],
+  ["+1.000", "empresas atendidas"],
+  ["+3.000", "estudos e regularizações ambientais realizados"],
+];
+const FIGURES_TODO = "Números do site institucional da Elementar. Validar com o cliente";
+
 // Origem das fotos (provisórias, para o protótipo).
 const SRC = {
   "min-cava-caminhao": "big-truck-looks-small-in-an-open.jpg",
@@ -84,8 +94,8 @@ const PAGES = [
         text: "Atuamos na regularização e gestão ambiental de operações industriais, com experiência em licenciamento, resíduos, efluentes, emissões, outorgas, monitoramentos e atendimento a condicionantes em Goiás.",
         clients: ["Sakura", "Topázio"],
         clientsTodo: "Inserir logos",
-        figures: ["anos de atuação", "projetos conduzidos", "licenças ou processos acompanhados"],
-        figuresTodo: "Conferir números com o cliente",
+        figures: FIGURES,
+        figuresTodo: FIGURES_TODO,
       },
       {
         type: "signals",
@@ -274,8 +284,8 @@ const PAGES = [
         h2: "Propriedades rurais que já contaram com a Elementar",
         text: "Atuamos com proprietários rurais e empreendimentos do agronegócio na identificação de pendências e na condução de soluções técnicas para adequação ambiental.",
         figuresLabel: "Experiência em números",
-        figures: ["propriedades atendidas", "processos conduzidos", "municípios atendidos"],
-        figuresTodo: "Validar nomes, autorizações e números com o cliente",
+        figures: FIGURES,
+        figuresTodo: FIGURES_TODO,
       },
       {
         type: "faq",
@@ -344,8 +354,8 @@ const PAGES = [
         clients: [],
         clientsTodo: "Inserir projetos, minas, pedreiras ou empreendimentos",
         figuresLabel: "Experiência em números",
-        figures: ["empreendimentos minerários atendidos", "projetos ou estudos conduzidos", "processos ambientais acompanhados"],
-        figuresTodo: "Validar nomes, autorizações e números com o cliente",
+        figures: FIGURES,
+        figuresTodo: FIGURES_TODO,
       },
       {
         type: "signals",
@@ -488,7 +498,7 @@ const SECTIONS = {
     <div class="figures field-teal">
       <div class="wrap g">
         ${s.figuresLabel ? `<p class="figures-label rv">${esc(s.figuresLabel)}</p>` : ""}
-        ${s.figures.map((f, i) => `<p class="figure rv" style="--d:${i}"><b>X</b><span>${esc(f)}</span></p>`).join("\n        ")}
+        ${s.figures.map(([n, f], i) => `<p class="figure rv" style="--d:${i}"><b>${esc(n)}</b><span>${esc(f)}</span></p>`).join("\n        ")}
         <span class="todo">${esc(s.figuresTodo)}</span>
       </div>
     </div>
