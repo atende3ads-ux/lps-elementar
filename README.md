@@ -11,6 +11,10 @@ Protótipos para aprovação das três landing pages por segmento da Elementar, 
 
 As páginas têm `noindex, nofollow` e não aparecem em buscadores.
 
+## Layout em aprovação
+
+A LP de Indústria está no layout novo (`layout-v2.mjs` e `assets/v2.css`, fonte Figtree). Rural e Mineração seguem no layout anterior até a aprovação; depois o novo vale para as três.
+
 ## Estrutura
 
 - `build.mjs`: gera as três páginas e o índice. Para mudar texto, edite nele e rode `node build.mjs`.

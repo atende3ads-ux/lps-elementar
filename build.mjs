@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { pageV2 } from "./layout-v2.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -692,7 +693,12 @@ ${p.sections.map((s) => SECTIONS[s.type](s, p)).join("\n")}
 
 for (const p of PAGES) {
   mkdirSync(join(ROOT, p.slug), { recursive: true });
-  writeFileSync(join(ROOT, p.slug, "index.html"), page(p));
+  // A LP de Indústria usa o layout v2 (em aprovação); as outras seguem no layout anterior.
+  const V2 = { industria: ["ind-linha", "ind-efluentes", "ind-tanques", "ind-galpao"] };
+  const html = V2[p.slug]
+    ? pageV2(p, { esc, FOOTER, credits: V2[p.slug].map(creditOf).filter(Boolean).join(" · ") })
+    : page(p);
+  writeFileSync(join(ROOT, p.slug, "index.html"), html);
   console.log("ok", p.slug);
 }
 

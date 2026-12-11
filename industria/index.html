@@ -9,43 +9,37 @@
 <link rel="icon" href="../assets/logo-elementar.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/v2.css?v=1">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="top-logo" href="#" aria-label="Elementar Soluções Ambientais"><img src="../assets/logo-elementar.svg" alt="Elementar Soluções Ambientais" width="2081" height="512"></a>
-    <div class="top-right">
-      <a class="top-tel" href="tel:+556232429208">(62) 3242-9208</a>
-      <a class="btn" href="#form-hero">Fale com um especialista</a>
-    </div>
+    <a class="top-logo" href="#" aria-label="Elementar Soluções Ambientais"><img src="../assets/logo-elementar-branca.svg" alt="Elementar Soluções Ambientais" width="2081" height="512"></a>
+    <nav class="top-nav" aria-label="Seções">
+      <a href="#servicos">Como podemos ajudar</a>
+      <a href="#assessoria">Assessoria ambiental contínua</a>
+      <a href="#como-funciona">Como funciona</a>
+    </nav>
+    <a class="top-tel" href="tel:+556232429208"><span class="top-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></span><span>(62) 3242-9208</span></a>
   </div>
 </header>
 
 <main>
-  <section class="wrap hero">
-    <div class="hero-main">
-      <div class="mosaic">
-        <div class="w2"><img class="cover" src="../assets/fotos/ind-galpao.webp" alt="Interior de um galpão industrial com linha de produção" width="1400" height="1000" fetchpriority="high"></div>
-        <div class="tile-seg" aria-hidden="true"></div>
-        <div class="m-hide"><img class="cover" src="../assets/fotos/ind-chamine.webp" alt="Chaminé de uma planta industrial sob céu claro" width="1400" height="1000" fetchpriority="high"></div>
-        <p class="tile-teal kicker">SOLUÇÕES AMBIENTAIS PARA INDÚSTRIAS EM GOIÁS</p>
-        <div class="w2"><img class="cover" src="../assets/fotos/ind-linha.webp" alt="Linha de produção com bobinas de fio amarelo" width="1400" height="1000" fetchpriority="high"></div>
-        <div class="tile-lime m-hide" aria-hidden="true"></div>
-      </div>
+  <section class="hero">
+    <div class="hero-photo" aria-hidden="true"><img src="../assets/fotos/ind-linha.webp" alt="" width="1400" height="1000" fetchpriority="high"></div>
+    <div class="wrap hero-grid">
       <div class="hero-copy">
-        <h1 class="long">Regularização e gestão ambiental para manter sua indústria em conformidade</h1>
-        <div class="hero-sub">
-          <p>Licenciamento, resíduos, efluentes, emissões, outorga e condicionantes conduzidos por uma equipe técnica que conhece as exigências ambientais do setor industrial.</p>
-          <div class="hero-cta">
-            <a class="btn" href="#form-hero">Fale com um especialista</a>
-            
-          </div>
+        <p class="pill"><span class="pill-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20V10l6 4v-4l6 4V5h4v15z"/><path d="M2 20h20"/></svg></span>SOLUÇÕES AMBIENTAIS PARA INDÚSTRIAS EM GOIÁS</p>
+        <h1>Regularização e gestão ambiental para manter sua indústria em conformidade</h1>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="lede">Licenciamento, resíduos, efluentes, emissões, outorga e condicionantes conduzidos por uma equipe técnica que conhece as exigências ambientais do setor industrial.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#form-hero"><span>Fale com um especialista</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+          
         </div>
       </div>
-    </div>
-    <div class="form rv" id="form-hero">
+      <div class="form card tab rv" id="form-hero">
         <h2 class="form-title">Conte o que sua indústria precisa resolver</h2>
         <form data-wa="Olá! Preciso de apoio ambiental para a minha indústria. [IND]" aria-label="Conte o que sua indústria precisa resolver" novalidate>
           <div><label for="form-hero-nome">Nome</label><input id="form-hero-nome" name="nome" type="text" autocomplete="name" required></div>
@@ -63,33 +57,33 @@
               <label class="chip"><input type="radio" name="grupo-0" value="Outro" required><span>Outro</span></label>
             </div>
           </fieldset>
-          <button class="btn full" type="submit">Enviar e continuar no WhatsApp</button>
+          <button class="btn full" type="submit"><span>Enviar e continuar no WhatsApp</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
           <p class="form-ok" role="status" hidden>Abrimos o WhatsApp em uma nova aba para você continuar a conversa.</p>
           <p class="form-note full">Atendimento voltado a demandas ambientais de indústrias. Não realizamos emissão de alvará de funcionamento.</p>
         </form>
       </div>
+    </div>
   </section>
 
-  <section class="sec" id="experiencia" style="padding-bottom:0">
-    <div class="wrap g proof-top">
-      <div class="proof-photo rv"><img class="cover" src="../assets/fotos/ind-tanques.webp" alt="Tanques de armazenamento industriais à beira d'água" width="1400" height="1000" loading="lazy" decoding="async"></div>
-      <div class="proof-text">
+  <section class="sec sec-tone" id="experiencia">
+    <div class="wrap split">
+      <div>
+      <header class="head">
+        <p class="pill">Experiência com operações industriais</p>
         <h2 class="rv">Indústrias que já contaram com a Elementar</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Atuamos na regularização e gestão ambiental de operações industriais, com experiência em licenciamento, resíduos, efluentes, emissões, outorgas, monitoramentos e atendimento a condicionantes em Goiás.</p>
+      </header>
         <div class="clients rv" style="--d:2">
           
-          <span class="client">Sakura</span>
-          <span class="client">Topázio</span>
+          <span class="client">Sakura</span><span class="client">Topázio</span>
           <span class="todo">Inserir logos</span>
         </div>
       </div>
-    </div>
-    <div class="figures field-teal">
-      <div class="wrap g">
-        
-        <p class="figure rv" style="--d:0"><b>8</b><span>anos de atuação</span></p>
-        <p class="figure rv" style="--d:1"><b>+1.000</b><span>empresas atendidas</span></p>
-        <p class="figure rv" style="--d:2"><b>+3.000</b><span>estudos e regularizações ambientais realizados</span></p>
+      <div class="stats">
+        <p class="stat card rv" style="--d:0"><b>8</b><span>anos de atuação</span></p>
+        <p class="stat card rv" style="--d:1"><b>+1.000</b><span>empresas atendidas</span></p>
+        <p class="stat card rv" style="--d:2"><b>+3.000</b><span>estudos e regularizações ambientais realizados</span></p>
         <span class="todo">Números do site institucional da Elementar. Validar com o cliente</span>
       </div>
     </div>
@@ -97,129 +91,149 @@
 
   <section class="sec" id="sinais">
     <div class="wrap">
-      <div class="g sec-head">
+      <header class="head head-center">
+        <p class="pill">Sinais de atenção na sua operação</p>
         <h2 class="rv">Pendências ambientais podem gerar autuações, paralisações e custos inesperados</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Licenças desatualizadas, controles incompletos e obrigações em aberto também podem afetar a regularidade e a reputação da empresa.</p>
-      </div>
-      <ul class="signals">
-        <li class="tile-tone rv" style="--d:0"><h3>Licença ambiental vencida ou inexistente</h3><p>Operação sem regularização ou com licenças desatualizadas precisa ter a situação avaliada para definir o processo aplicável.</p></li>
-        <li class="tile-tone-2 rv" style="--d:1"><h3>Resíduos sem gerenciamento estruturado</h3><p>Armazenamento, transporte ou destinação inadequados aumentam a exposição da empresa a pendências ambientais.</p></li>
-        <li class="pic rv" style="--d:2"><img class="cover" src="../assets/fotos/ind-reservatorios.webp" alt="Reservatórios para armazenamento de produtos químicos" width="1400" height="1000" loading="lazy" decoding="async"></li>
-        <li class="tile-teal rv" style="--d:2"><h3>Efluentes e emissões que exigem controle</h3><p>Parâmetros fora dos limites aplicáveis ou sem monitoramento adequado precisam de avaliação e acompanhamento técnico.</p></li>
-        <li class="tile-teal rv" style="--d:3"><h3>Captação de água sem documentação válida</h3><p>O uso de recursos hídricos pode exigir outorga e documentação compatível com a captação realizada pela indústria.</p></li>
-        <li class="pic rv" style="--d:1"><img class="cover" src="../assets/fotos/ind-chamine.webp" alt="Chaminé e edifício de uma planta industrial" width="1400" height="1000" loading="lazy" decoding="async"></li>
-        <li class="tile-tone rv" style="--d:0"><h3>Condicionantes pendentes</h3><p>Exigências vinculadas às licenças ambientais ainda não atendidas podem comprometer a regularidade da operação.</p></li>
-        <li class="tile-tone-2 rv" style="--d:1"><h3>Documentos e processos sem controle</h3><p>Informações dispersas e falta de acompanhamento de prazos aumentam o risco de perder entregas e obrigações ambientais.</p></li>
+      </header>
+      <ul class="grid3">
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 3 20h18z"/><path d="M12 10v5M12 17.4v.2"/></svg></span><h3>Licença ambiental vencida ou inexistente</h3><p>Operação sem regularização ou com licenças desatualizadas precisa ter a situação avaliada para definir o processo aplicável.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M10 7V4h4v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg></span><h3>Resíduos sem gerenciamento estruturado</h3><p>Armazenamento, transporte ou destinação inadequados aumentam a exposição da empresa a pendências ambientais.</p></li>
+        <li class="card tab rv" style="--d:2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9h10a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3M3 19h7"/></svg></span><h3>Efluentes e emissões que exigem controle</h3><p>Parâmetros fora dos limites aplicáveis ou sem monitoramento adequado precisam de avaliação e acompanhamento técnico.</p></li>
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg></span><h3>Captação de água sem documentação válida</h3><p>O uso de recursos hídricos pode exigir outorga e documentação compatível com a captação realizada pela indústria.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17"/></svg></span><h3>Condicionantes pendentes</h3><p>Exigências vinculadas às licenças ambientais ainda não atendidas podem comprometer a regularidade da operação.</p></li>
+        <li class="card tab rv" style="--d:2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><h3>Documentos e processos sem controle</h3><p>Informações dispersas e falta de acompanhamento de prazos aumentam o risco de perder entregas e obrigações ambientais.</p></li>
       </ul>
-      <div class="g btn-row"><div class="on-axis rv"><a class="btn" href="#contato">Fale com um especialista</a></div></div>
+      <div class="cta-row rv"><a class="btn" href="#contato"><span>Fale com um especialista</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
     </div>
   </section>
 
-  <section class="sec field-teal" id="servicos">
+  <section class="sec sec-tone sec-round" id="servicos">
     <div class="wrap">
-      <div class="g sec-head">
+      <header class="head head-center">
+        <p class="pill">Como podemos ajudar</p>
         <h2 class="rv">Licenciamento, resíduos, efluentes, outorga e monitoramentos para a rotina industrial</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">A atuação é definida conforme a atividade, o porte da operação e as exigências ambientais aplicáveis à empresa.</p>
-      </div>
-      <div class="g services">
-        <div class="services-photo rv"><img class="cover" src="../assets/fotos/ind-efluentes.webp" alt="Tanque circular de uma estação de tratamento de efluentes" width="1400" height="1000" loading="lazy" decoding="async"></div>
-        <ul class="services-list">
-          <li class="rv" style="--d:0"><h3>Licenciamento ambiental</h3><p>Condução de processos de licenciamento, renovações e alterações junto aos órgãos competentes.</p></li>
-          <li class="rv" style="--d:1"><h3>Licença ambiental corretiva</h3><p>Apoio na regularização de indústrias que já estão em operação e precisam adequar sua situação ambiental.</p></li>
-          <li class="rv" style="--d:2"><h3>PGRS e gestão de resíduos</h3><p>Elaboração e implementação do Plano de Gerenciamento de Resíduos Sólidos, com foco na rastreabilidade e na destinação correta dos resíduos.</p></li>
-          <li class="rv" style="--d:0"><h3>Efluentes e emissões atmosféricas</h3><p>Estudos, projetos e suporte técnico para o controle de efluentes líquidos e emissões atmosféricas conforme a legislação aplicável.</p></li>
-          <li class="rv" style="--d:1"><h3>Outorga de uso da água</h3><p>Apoio na regularização de captações e no uso de recursos hídricos, com análise técnica e documental.</p></li>
-          <li class="rv" style="--d:2"><h3>Monitoramentos e análises</h3><p>Planejamento e acompanhamento de campanhas de monitoramento de água, efluentes, emissões, ruído, solo e outros parâmetros aplicáveis à operação.</p></li>
-          <li class="rv" style="--d:0"><h3>Condicionantes e adequação às normas ambientais</h3><p>Acompanhamento das exigências previstas nas licenças e suporte para adequação à legislação aplicável ao setor.</p></li>
+      </header>
+      <div class="services">
+        <div class="services-photo rv"><img src="../assets/fotos/ind-efluentes.webp" alt="Tanque circular de uma estação de tratamento de efluentes" width="1400" height="1000" loading="lazy" decoding="async"></div>
+        <ul class="rows">
+          <li class="card side rv" style="--d:0"><div><h3>Licenciamento ambiental</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 15l2 2 4-4"/></svg></span></div><p>Condução de processos de licenciamento, renovações e alterações junto aos órgãos competentes.</p></li>
+          <li class="card side rv" style="--d:1"><div><h3>Licença ambiental corretiva</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.5 6.500a4 4 0 0 0-5.300 5.300L3 18l3 3 6.200-6.200a4 4 0 0 0 5.300-5.300L15 12l-3-3z"/></svg></span></div><p>Apoio na regularização de indústrias que já estão em operação e precisam adequar sua situação ambiental.</p></li>
+          <li class="card side rv" style="--d:2"><div><h3>PGRS e gestão de resíduos</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M10 7V4h4v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg></span></div><p>Elaboração e implementação do Plano de Gerenciamento de Resíduos Sólidos, com foco na rastreabilidade e na destinação correta dos resíduos.</p></li>
+          <li class="card side rv" style="--d:0"><div><h3>Efluentes e emissões atmosféricas</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9h10a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3M3 19h7"/></svg></span></div><p>Estudos, projetos e suporte técnico para o controle de efluentes líquidos e emissões atmosféricas conforme a legislação aplicável.</p></li>
+          <li class="card side rv" style="--d:1"><div><h3>Outorga de uso da água</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg></span></div><p>Apoio na regularização de captações e no uso de recursos hídricos, com análise técnica e documental.</p></li>
+          <li class="card side rv" style="--d:2"><div><h3>Monitoramentos e análises</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/><circle cx="12" cy="18" r="1"/></svg></span></div><p>Planejamento e acompanhamento de campanhas de monitoramento de água, efluentes, emissões, ruído, solo e outros parâmetros aplicáveis à operação.</p></li>
+          <li class="card side rv" style="--d:0"><div><h3>Condicionantes e adequação às normas ambientais</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17"/></svg></span></div><p>Acompanhamento das exigências previstas nas licenças e suporte para adequação à legislação aplicável ao setor.</p></li>
         </ul>
-        <a class="btn" href="#contato">Quero avaliar minha situação ambiental</a>
       </div>
+      <div class="cta-row rv"><a class="btn" href="#contato"><span>Quero avaliar minha situação ambiental</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
     </div>
   </section>
 
   <section class="sec" id="assessoria">
     <div class="wrap">
-      <div class="g sec-head">
+      <div class="card care">
+        <div class="care-text">
+      <header class="head">
+        <p class="pill">Assessoria ambiental contínua</p>
         <h2 class="rv">Prazos, condicionantes e documentos ambientais acompanhados ao longo do ano</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Para indústrias sem engenheiro ambiental interno, a assessoria contínua mantém as obrigações ambientais previstas no escopo sob acompanhamento técnico. Licenças emitidas continuam exigindo controle de prazos, relatórios, monitoramentos, condicionantes e documentação.</p>
-        <p class="lede rv" style="--d:2">A equipe organiza as próximas entregas, acompanha as demandas recorrentes e orienta a empresa sobre o que precisa ser preparado em cada etapa.</p>
-      </div>
-      <div class="g care">
-        <div class="care-photo rv"><img class="cover" src="../assets/fotos/ind-galpao.webp" alt="Galpão industrial visto por dentro" width="1400" height="1000" loading="lazy" decoding="async"></div>
-        <div class="care-tile tile-seg rv" style="--d:1">
-          <ul>
-            <li>Acompanhamento de prazos e condicionantes</li>
-            <li>Organização de documentos e processos ambientais</li>
-            <li>Planejamento e acompanhamento de monitoramentos</li>
-            <li>Suporte na adequação às exigências aplicáveis</li>
+        <p class="lede rv" style="--d:1">A equipe organiza as próximas entregas, acompanha as demandas recorrentes e orienta a empresa sobre o que precisa ser preparado em cada etapa.</p>
+      </header>
+          <ul class="checks rv" style="--d:2">
+            <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>Acompanhamento de prazos e condicionantes</li>
+            <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>Organização de documentos e processos ambientais</li>
+            <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>Planejamento e acompanhamento de monitoramentos</li>
+            <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>Suporte na adequação às exigências aplicáveis</li>
           </ul>
-          <a class="btn btn-ink" href="#contato">Quero conhecer a assessoria contínua</a>
+          <div class="rv" style="--d:3"><a class="btn" href="#contato"><span>Quero conhecer a assessoria contínua</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
+        </div>
+        <div class="care-photos rv" style="--d:1">
+          <div><img src="../assets/fotos/ind-tanques.webp" alt="Tanques de armazenamento industriais" width="1400" height="1000" loading="lazy" decoding="async"></div>
+          <div><img src="../assets/fotos/ind-galpao.webp" alt="Interior de um galpão industrial" width="1400" height="1000" loading="lazy" decoding="async"></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="sec field-tone" id="como-funciona">
+  <section class="sec" id="como-funciona" style="padding-top:0">
     <div class="wrap">
-      <div class="g sec-head">
+      <header class="head head-center">
+        <p class="pill">Como funciona</p>
         <h2 class="rv">A situação da operação define o processo, os documentos e as próximas entregas</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">A equipe avalia o cenário da indústria, identifica as pendências e conduz as etapas previstas no serviço contratado.</p>
-      </div>
+      </header>
       <ol class="steps">
-        <li class="rv" style="--i:0"><h3>01. Avaliação inicial sem compromisso</h3><p>A equipe entende a atividade, a localização, a situação ambiental atual e o motivo que levou a empresa a buscar apoio.</p></li>
-        <li class="rv" style="--i:1"><h3>02. Diagnóstico técnico e documental</h3><p>São identificadas licenças, documentos, controles, monitoramentos ou regularizações que precisam ser tratados.</p></li>
-        <li class="rv" style="--i:2"><h3>03. Condução do processo</h3><p>A Elementar prepara e acompanha as etapas, documentos e entregas previstas no escopo junto aos órgãos competentes.</p></li>
-        <li class="rv" style="--i:3"><h3>04. Acompanhamento das próximas obrigações</h3><p>Quando previsto no serviço, a equipe continua acompanhando condicionantes, monitoramentos, relatórios e demais demandas da operação.</p></li>
+        <li class="rv" style="--d:0"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>01. Avaliação inicial sem compromisso</h3><p>A equipe entende a atividade, a localização, a situação ambiental atual e o motivo que levou a empresa a buscar apoio.</p></li>
+        <li class="rv" style="--d:1"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.500-4.500"/></svg></span><h3>02. Diagnóstico técnico e documental</h3><p>São identificadas licenças, documentos, controles, monitoramentos ou regularizações que precisam ser tratados.</p></li>
+        <li class="rv" style="--d:2"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><h3>03. Condução do processo</h3><p>A Elementar prepara e acompanha as etapas, documentos e entregas previstas no escopo junto aos órgãos competentes.</p></li>
+        <li class="rv" style="--d:3"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M9 15l2 2 4-4"/></svg></span><h3>04. Acompanhamento das próximas obrigações</h3><p>Quando previsto no serviço, a equipe continua acompanhando condicionantes, monitoramentos, relatórios e demais demandas da operação.</p></li>
       </ol>
-      <div class="steps-cta rv"><a class="btn" href="#contato">Solicitar uma avaliação inicial</a></div>
+      <div class="cta-row rv"><a class="btn" href="#contato"><span>Solicitar uma avaliação inicial</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
     </div>
   </section>
 
-  <section class="sec field-seg" id="por-que">
-    <div class="wrap">
-      <div class="g sec-head">
+  <section class="sec sec-tone sec-round" id="por-que">
+    <div class="wrap split split-why">
+      <div class="why-intro">
+      <header class="head">
+        <p class="pill">Por que contar com a Elementar?</p>
         <h2 class="rv">Equipe técnica atualizada com a legislação e as particularidades da indústria</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">O atendimento considera o porte da operação, o segmento e os objetivos da empresa antes de definir o escopo de trabalho.</p>
+      </header>
+        <div class="rv" style="--d:2"><a class="btn" href="#contato"><span>Fale com a Elementar</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
       </div>
-      <ul class="why" style="--cols:4">
-        <li class="rv" style="--d:0"><h3>Atendimento técnico especializado</h3><p>Equipe experiente e atualizada com a legislação ambiental e com as particularidades do setor industrial.</p></li>
-        <li class="rv" style="--d:1"><h3>Soluções conforme a realidade da operação</h3><p>A análise considera o porte da indústria, o segmento, a situação ambiental atual e o que a empresa precisa resolver.</p></li>
-        <li class="rv" style="--d:2"><h3>Apoio em processos e documentações</h3><p>Da análise inicial às entregas previstas no serviço, com acompanhamento dos documentos e das etapas necessárias.</p></li>
-        <li class="rv" style="--d:0"><h3>Organização, prevenção de riscos e segurança jurídica</h3><p>Mais controle sobre licenças, condicionantes, documentos e prazos ajuda a reduzir pendências que podem afetar a operação.</p></li>
-        
+      <ul class="grid2">
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3.500 3.500 0 0 1 0 7M21 20a6 6 0 0 0-4-5.600"/></svg></span><h3>Atendimento técnico especializado</h3><p>Equipe experiente e atualizada com a legislação ambiental e com as particularidades do setor industrial.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.500"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span><h3>Soluções conforme a realidade da operação</h3><p>A análise considera o porte da indústria, o segmento, a situação ambiental atual e o que a empresa precisa resolver.</p></li>
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><h3>Apoio em processos e documentações</h3><p>Da análise inicial às entregas previstas no serviço, com acompanhamento dos documentos e das etapas necessárias.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.500-3.200 8-8 9-4.800-1-8-4.500-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Organização, prevenção de riscos e segurança jurídica</h3><p>Mais controle sobre licenças, condicionantes, documentos e prazos ajuda a reduzir pendências que podem afetar a operação.</p></li>
       </ul>
-      <div class="btn-row rv"><a class="btn btn-ink" href="#contato">Fale com a Elementar</a></div>
     </div>
   </section>
 
-  <section id="duvidas">
-    <div class="faq-head field-teal">
-      <div class="wrap">
-      <div class="g sec-head">
+  <section class="sec" id="duvidas">
+    <div class="wrap wrap-narrow">
+      <header class="head head-center">
+        <p class="pill">O que você precisa saber</p>
         <h2 class="rv">Dúvidas sobre licenciamento e gestão ambiental industrial</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Licenças, prazos e exigências variam conforme a atividade, a localização e a situação ambiental de cada operação.</p>
-      </div>
+      </header>
+      <div class="faq">
+        <details class="card rv" open><summary><h3>Minha licença venceu. E agora?</h3><i aria-hidden="true"></i></summary><p>É preciso avaliar a situação da licença e quais medidas se aplicam à atividade da indústria. A Elementar analisa o caso e orienta sobre o processo necessário para buscar a regularização.</p></details>
+        <details class="card rv" open><summary><h3>Uma empresa antiga sem licença consegue se regularizar?</h3><i aria-hidden="true"></i></summary><p>Existem situações em que uma indústria que já está em operação pode passar por um processo de regularização ambiental. O caminho depende da atividade, da localização e das condições atuais da operação.</p></details>
+        <details class="card rv"><summary><h3>Quanto tempo leva o processo?</h3><i aria-hidden="true"></i></summary><p>O prazo varia conforme o tipo de licença, os documentos e estudos necessários, a complexidade da atividade e o tempo de análise do órgão competente. A Elementar não trabalha com promessa de prazo ou aprovação.</p></details>
+        <details class="card rv"><summary><h3>Quais órgãos analisam o licenciamento?</h3><i aria-hidden="true"></i></summary><p>A competência depende da atividade, da localização e das características do empreendimento. Na avaliação inicial, a equipe identifica o enquadramento aplicável ao caso.</p></details>
+        <details class="card rv"><summary><h3>Vocês fazem acompanhamento mensal?</h3><i aria-hidden="true"></i></summary><p>Sim. A assessoria ambiental contínua pode incluir acompanhamento de condicionantes, documentos, monitoramentos, relatórios e outras demandas recorrentes previstas no escopo contratado.</p></details>
+        <details class="card rv"><summary><h3>Atendem fora de Goiânia?</h3><i aria-hidden="true"></i></summary><p>Sim. A Elementar atende indústrias em Goiás, incluindo polos como Goiânia, Aparecida de Goiânia, Anápolis, Senador Canedo e Hidrolândia.</p></details>
       </div>
     </div>
-    <dl class="faq">
-      <div><div class="wrap g rv"><dt>Minha licença venceu. E agora?</dt><dd>É preciso avaliar a situação da licença e quais medidas se aplicam à atividade da indústria. A Elementar analisa o caso e orienta sobre o processo necessário para buscar a regularização.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Uma empresa antiga sem licença consegue se regularizar?</dt><dd>Existem situações em que uma indústria que já está em operação pode passar por um processo de regularização ambiental. O caminho depende da atividade, da localização e das condições atuais da operação.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Quanto tempo leva o processo?</dt><dd>O prazo varia conforme o tipo de licença, os documentos e estudos necessários, a complexidade da atividade e o tempo de análise do órgão competente. A Elementar não trabalha com promessa de prazo ou aprovação.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Quais órgãos analisam o licenciamento?</dt><dd>A competência depende da atividade, da localização e das características do empreendimento. Na avaliação inicial, a equipe identifica o enquadramento aplicável ao caso.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Vocês fazem acompanhamento mensal?</dt><dd>Sim. A assessoria ambiental contínua pode incluir acompanhamento de condicionantes, documentos, monitoramentos, relatórios e outras demandas recorrentes previstas no escopo contratado.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Atendem fora de Goiânia?</dt><dd>Sim. A Elementar atende indústrias em Goiás, incluindo polos como Goiânia, Aparecida de Goiânia, Anápolis, Senador Canedo e Hidrolândia.</dd></div></div>
-    </dl>
   </section>
 
-  <section class="sec field-teal" id="contato">
-    <div class="wrap g final">
-      <h2 class="rv">Conte o que precisa ser regularizado ou acompanhado na sua indústria</h2>
-      <div class="final-text">
+  <section class="final" id="contato">
+    <div class="wrap">
+      <div class="card final-card">
+        <div class="final-text">
+      <header class="head">
+        <p class="pill">Ficou na dúvida?</p>
+        <h2 class="rv">Conte o que precisa ser regularizado ou acompanhado na sua indústria</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Nossa equipe avalia a situação inicial e orienta sobre o tipo de apoio técnico aplicável ao seu caso.</p>
-        <div class="rv" style="--d:2"><a class="btn" href="#form-final">Fale com um especialista</a></div>
-        <div class="final-photo rv" style="--d:3"><img class="cover" src="../assets/licenciamento-ambiental.webp" alt="Equipe da Elementar Soluções Ambientais" width="530" height="531" loading="lazy" decoding="async"></div>
-      </div>
-      <div class="form form-paper rv" id="form-final">
+      </header>
+          <div class="rv" style="--d:2"><a class="btn" href="#form-final"><span>Fale com um especialista</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
+          <ul class="contacts rv" style="--d:3">
+            <li><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></span><a href="tel:+556232429208">(62) 3242-9208</a></li>
+            <li><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><a href="mailto:comercial@elementarambiental.com">comercial@elementarambiental.com</a></li>
+          </ul>
+        </div>
+        <div class="form card tab rv" id="form-final">
         
         <form data-wa="Olá! Preciso de apoio ambiental para a minha indústria. [IND]" aria-label="Conte o que sua indústria precisa resolver" novalidate>
           <div><label for="form-final-nome">Nome</label><input id="form-final-nome" name="nome" type="text" autocomplete="name" required></div>
@@ -237,30 +251,24 @@
               <label class="chip"><input type="radio" name="grupo-0" value="Outro" required><span>Outro</span></label>
             </div>
           </fieldset>
-          <button class="btn full" type="submit">Enviar e continuar no WhatsApp</button>
+          <button class="btn full" type="submit"><span>Enviar e continuar no WhatsApp</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
           <p class="form-ok" role="status" hidden>Abrimos o WhatsApp em uma nova aba para você continuar a conversa.</p>
           <p class="form-note full">Atendimento voltado a demandas ambientais de indústrias. Não realizamos emissão de alvará de funcionamento.</p>
         </form>
       </div>
+      </div>
     </div>
+    <footer class="foot wrap">
+      <div class="foot-grid">
+        <div><img src="../assets/logo-elementar-branca.svg" alt="Elementar Soluções Ambientais" width="2081" height="512" loading="lazy"></div>
+        <p><strong>Elementar Soluções Ambientais</strong>CNPJ 35.085.912/0001-98<br><a href="mailto:comercial@elementarambiental.com">comercial@elementarambiental.com</a><br><a href="tel:+556232429208">(62) 3242-9208</a></p>
+        <p><strong>Endereço:</strong>Rua 03, número 800, Edifício Office Tower, salas 104/105<br>CEP 74115-050, Setor Oeste, Goiânia, Goiás</p>
+      </div>
+      <p class="foot-notice"><strong>Aviso</strong>A Elementar é uma consultoria privada e independente, sem vínculo com órgãos públicos. Prazos, licenças e aprovações dependem da análise dos órgãos competentes e não podem ser garantidos.</p>
+      <p class="foot-credits">Fotografias provisórias do protótipo: Odzir, CC BY-SA 4.0 · Czeva, CC BY-SA 4.0 · Alan Hughes, CC BY-SA 2.0 · Rodelar, CC BY-SA 3.0.</p>
+    </footer>
   </section>
 </main>
-
-<footer class="foot">
-  <div class="wrap">
-    <div class="g foot-top">
-      <div class="foot-logo"><img src="../assets/logo-elementar-branca.svg" alt="Elementar Soluções Ambientais" width="2081" height="512" loading="lazy"></div>
-      <p class="foot-col"><strong>Elementar Soluções Ambientais</strong>CNPJ 35.085.912/0001-98</p>
-      <p class="foot-col"><strong>Endereço:</strong>Rua 03, número 800, Edifício Office Tower, salas 104/105<br>CEP 74115-050, Setor Oeste, Goiânia, Goiás</p>
-    </div>
-    <a class="foot-tel" href="tel:+556232429208">(62) 3242-9208</a>
-    <a class="foot-mail" href="mailto:comercial@elementarambiental.com">comercial@elementarambiental.com</a>
-    <div class="g foot-notice">
-      <div><strong>Aviso</strong>A Elementar é uma consultoria privada e independente, sem vínculo com órgãos públicos. Prazos, licenças e aprovações dependem da análise dos órgãos competentes e não podem ser garantidos.</div>
-      <p>Fotografias provisórias do protótipo: Rodelar, CC BY-SA 3.0 · Velvet, CC BY-SA 4.0 · Odzir, CC BY-SA 4.0 · Alan Hughes, CC BY-SA 2.0 · Fusion, CC BY 3.0 · Czeva, CC BY-SA 4.0.</p>
-    </div>
-  </div>
-</footer>
-<script src="../assets/main.js" defer></script>
+<script src="../assets/main.js?v=2" defer></script>
 </body>
 </html>
