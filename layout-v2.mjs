@@ -57,7 +57,7 @@ const META = {
     },
     photos: {
       services: ["ind-efluentes", "Tanque circular de uma estação de tratamento de efluentes"],
-      care: [["ind-tanques", "Tanques de armazenamento industriais"], ["ind-galpao", "Interior de um galpão industrial"]],
+      care: [["../equipe/reuniao-1", "Equipe da Elementar em reunião analisando um mapa"], ["../equipe/reuniao-2", "Equipe da Elementar reunida na sala de reuniões"]],
     },
     logos: { Sakura: "sakura.png", "Topázio": "topazio.png" },
   },
@@ -244,13 +244,14 @@ export function pageV2(p, { esc, FOOTER, credits }) {
 
     why: (s, cls) => `
   <section class="${cls} sec-round" id="por-que">
-    <div class="wrap split split-why">
-      <div class="why-intro">${head(s, m.labels.why, { center: false })}
-        <div class="rv" style="--d:2">${btn(s.cta)}</div>
+    <div class="wrap">${head(s, m.labels.why)}
+      <div class="why">
+        <div class="why-photo rv"><img src="../assets/equipe/socias.webp" alt="Sócias da Elementar Soluções Ambientais em frente à logo da empresa" width="1200" height="1500" loading="lazy" decoding="async"></div>
+        <ul class="grid2${s.items.length % 2 ? " grid2-odd" : ""}">
+          ${s.items.map(([t, d], i) => `<li class="card tab rv" style="--d:${i % 2}">${ico(m.icons.why[i])}<h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join("\n          ")}
+        </ul>
       </div>
-      <ul class="grid2${s.items.length % 2 ? " grid2-odd" : ""}">
-        ${s.items.map(([t, d], i) => `<li class="card tab rv" style="--d:${i % 2}">${ico(m.icons.why[i])}<h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join("\n        ")}
-      </ul>
+      <div class="cta-row rv">${btn(s.cta)}</div>
     </div>
   </section>`,
 
@@ -288,7 +289,7 @@ export function pageV2(p, { esc, FOOTER, credits }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/v2.css?v=2">
+<link rel="stylesheet" href="../assets/v2.css?v=4">
 </head>
 <body>
 <header class="top">
@@ -325,6 +326,7 @@ ${sections}
       <div class="card final-card">
         <div class="final-text">${head({ h2: p.final.h2, text: p.final.text }, m.labels.final, { center: false })}
           <div class="rv" style="--d:2">${btn(p.final.cta, "#form-final")}</div>
+          <div class="final-photo rv" style="--d:2"><img src="../assets/equipe/reuniao-3.webp" alt="Equipe da Elementar Soluções Ambientais em reunião" width="1600" height="1067" loading="lazy" decoding="async"></div>
           <ul class="contacts rv" style="--d:3">
             <li>${ico("phone", "ico ico-sm")}<a href="tel:+556232429208">${FOOTER.tel}</a></li>
             <li>${ico("mail", "ico ico-sm")}<a href="mailto:${FOOTER.mail}">${FOOTER.mail}</a></li>

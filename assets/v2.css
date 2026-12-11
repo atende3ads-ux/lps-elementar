@@ -163,7 +163,8 @@ h3 { font-size: 1.1875rem; font-weight: 600; line-height: 1.25; letter-spacing: 
 .checks li { display: flex; align-items: flex-start; gap: 12px; }
 .tick { flex: none; display: grid; place-items: center; width: 24px; height: 24px; margin-top: 2px; border-radius: 50%; background: var(--lime); color: var(--ink); }
 .tick svg { width: 14px; height: 14px; stroke-width: 2.4; }
-.care-photos { display: grid; grid-template-columns: 3fr 2fr; gap: 12px; min-height: 420px; }
+.care-photos { display: grid; grid-template-rows: 1fr 1fr; gap: 12px; min-height: 420px; }
+.care-photos div { min-height: 0; }
 .care-photos div { border-radius: 10px; overflow: hidden; }
 
 /* Como funciona */
@@ -176,8 +177,9 @@ h3 { font-size: 1.1875rem; font-weight: 600; line-height: 1.25; letter-spacing: 
 .steps .tag { background: var(--lime); padding: 5px 12px; border-radius: 6px; font-size: 0.875rem; font-weight: 500; }
 
 /* Por que */
-.split-why { align-items: start; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
-.why-intro { position: sticky; top: 112px; display: flex; flex-direction: column; align-items: flex-start; gap: 30px; }
+.why { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 20px; align-items: stretch; }
+.why-photo { border-radius: var(--radius); overflow: hidden; min-height: 460px; }
+.why-photo img, .final-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
 
 /* Dúvidas */
 .faq { display: grid; gap: 14px; }
@@ -195,6 +197,7 @@ h3 { font-size: 1.1875rem; font-weight: 600; line-height: 1.25; letter-spacing: 
 .final-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); gap: clamp(28px, 4vw, 64px); align-items: center; padding: clamp(24px, 4vw, 56px); color: var(--ink); background: linear-gradient(120deg, #e9eeeb, var(--white) 62%); }
 .final-card .head { margin-bottom: 26px; }
 .final-card .form { box-shadow: none; }
+.final-photo { width: 100%; aspect-ratio: 16 / 8; margin-top: 28px; border-radius: 10px; overflow: hidden; }
 .contacts { display: flex; flex-wrap: wrap; gap: 14px 28px; margin-top: 30px; font-weight: 500; }
 .contacts li { display: flex; align-items: center; gap: 12px; }
 .contacts a { text-decoration: none; }
@@ -221,13 +224,14 @@ h3 { font-size: 1.1875rem; font-weight: 600; line-height: 1.25; letter-spacing: 
 /* Tablet */
 @media (max-width: 1020px) {
   .top-nav { display: none; }
-  .hero-grid, .final-card, .split, .split-why, .care, .services { grid-template-columns: 1fr; }
+  .hero-grid, .final-card, .split, .why, .care, .services { grid-template-columns: 1fr; }
+  .why-photo { min-height: 0; aspect-ratio: 4 / 4.4; max-width: 520px; width: 100%; margin-inline: auto; }
   .hero-photo { inset: 0; opacity: 0.16; }
   .hero-photo::after { display: none; }
   .grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; }
   .steps::before { display: none; }
-  .services-photo, .why-intro { position: static; }
+  .services-photo { position: static; }
   .services-photo { aspect-ratio: 16 / 9; }
   .care-photos { min-height: 320px; }
   .foot-grid { grid-template-columns: 1fr 1fr; }
@@ -253,7 +257,8 @@ h3 { font-size: 1.1875rem; font-weight: 600; line-height: 1.25; letter-spacing: 
   .node { position: absolute; left: 0; top: 0; width: 60px; height: 60px; margin: 0; }
   .node svg { width: 24px; height: 24px; }
   .steps::before { display: block; top: 30px; bottom: 60px; left: 22px; right: auto; width: 16px; height: auto; }
-  .care-photos { grid-template-columns: 1fr 1fr; min-height: 220px; }
+  .care-photos { grid-template-rows: none; min-height: 0; }
+  .care-photos div { aspect-ratio: 3 / 2; }
   .btn { width: 100%; }
   .cta-row .btn, .hero-cta { width: 100%; }
   .foot-grid { grid-template-columns: 1fr; }

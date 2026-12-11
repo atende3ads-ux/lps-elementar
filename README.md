@@ -16,6 +16,7 @@ As páginas têm `noindex, nofollow` e não aparecem em buscadores.
 - `build.mjs`: conteúdo das três páginas e geração dos HTML. Para mudar texto, edite nele e rode `node build.mjs`.
 - `layout-v2.mjs` e `assets/v2.css`: layout das LPs (fonte Figtree), rótulos de seção, ícones e fotos por página.
 - `assets/styles.css` e `assets/main.js`: estilos e comportamento compartilhados.
+- `assets/equipe/`: fotos da equipe e das sócias, enviadas pela Elementar.
 - `assets/fotos/`: fotografias provisórias, com origem e licença em `credits.json`.
 
 ## Pendências antes de ir ao ar

@@ -695,7 +695,7 @@ for (const p of PAGES) {
   mkdirSync(join(ROOT, p.slug), { recursive: true });
   // A LP de Indústria usa o layout v2 (em aprovação); as outras seguem no layout anterior.
   const V2 = {
-    industria: ["ind-linha", "ind-efluentes", "ind-tanques", "ind-galpao"],
+    industria: ["ind-linha", "ind-efluentes"],
     rural: ["rur-entardecer", "rur-pivo"],
     mineracao: ["min-caminhao", "min-pedreira"],
   };
