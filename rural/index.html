@@ -9,43 +9,37 @@
 <link rel="icon" href="../assets/logo-elementar.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/v2.css?v=2">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="top-logo" href="#" aria-label="Elementar Soluções Ambientais"><img src="../assets/logo-elementar.svg" alt="Elementar Soluções Ambientais" width="2081" height="512"></a>
-    <div class="top-right">
-      <a class="top-tel" href="tel:+556232429208">(62) 3242-9208</a>
-      <a class="btn" href="#form-hero">Fale com um especialista</a>
-    </div>
+    <a class="top-logo" href="#" aria-label="Elementar Soluções Ambientais"><img src="../assets/logo-elementar-branca.svg" alt="Elementar Soluções Ambientais" width="2081" height="512"></a>
+    <nav class="top-nav" aria-label="Seções">
+      <a href="#servicos">Como podemos ajudar</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#duvidas">Dúvidas frequentes</a>
+    </nav>
+    <a class="top-tel" href="tel:+556232429208"><span class="top-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></span><span>(62) 3242-9208</span></a>
   </div>
 </header>
 
 <main>
-  <section class="wrap hero">
-    <div class="hero-main">
-      <div class="mosaic">
-        <div class="w2"><img class="cover" src="../assets/fotos/rur-lavoura-go.webp" alt="Lavouras de soja ao longo de uma rodovia em Goiás" width="1400" height="1000" fetchpriority="high"></div>
-        <div class="tile-seg" aria-hidden="true"></div>
-        <div class="m-hide"><img class="cover" src="../assets/fotos/rur-gado.webp" alt="Gado em pasto de uma fazenda no interior de Goiás" width="1400" height="1000" fetchpriority="high"></div>
-        <p class="tile-teal kicker">SOLUÇÕES AMBIENTAIS PARA IMÓVEIS RURAIS EM GOIÁS</p>
-        <div class="w2"><img class="cover" src="../assets/fotos/rur-entardecer.webp" alt="Campo cultivado ao entardecer" width="1400" height="1000" fetchpriority="high"></div>
-        <div class="tile-amber m-hide" aria-hidden="true"></div>
-      </div>
+  <section class="hero">
+    <div class="hero-photo" aria-hidden="true"><img src="../assets/fotos/rur-entardecer.webp" alt="" width="1400" height="1000" fetchpriority="high"></div>
+    <div class="wrap hero-grid">
       <div class="hero-copy">
+        <p class="pill"><span class="pill-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14"/><path d="M5 19c3-5 6-8 10-10"/></svg></span>SOLUÇÕES AMBIENTAIS PARA IMÓVEIS RURAIS EM GOIÁS</p>
         <h1>Regularização ambiental do seu imóvel rural</h1>
-        <div class="hero-sub">
-          <p>CAR, DAI, outorga, licenciamento e regularização de áreas para resolver notificações, atender exigências de financiamento e manter a propriedade ambientalmente regular em Goiás.</p>
-          <div class="hero-cta">
-            <a class="btn" href="#form-hero">Fale com um especialista</a>
-            <small>Atendimento em todo o estado de Goiás</small>
-          </div>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="lede">CAR, DAI, outorga, licenciamento e regularização de áreas para resolver notificações, atender exigências de financiamento e manter a propriedade ambientalmente regular em Goiás.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#form-hero"><span>Fale com um especialista</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+          <small>Atendimento em todo o estado de Goiás</small>
         </div>
       </div>
-    </div>
-    <div class="form rv" id="form-hero">
+      <div class="form card tab rv" id="form-hero">
         <h2 class="form-title">Conte o que precisa regularizar no imóvel</h2>
         <form data-wa="Olá! Preciso regularizar a parte ambiental do meu imóvel rural. [RUR]" aria-label="Conte o que precisa regularizar no imóvel" novalidate>
           <div><label for="form-hero-nome">Nome</label><input id="form-hero-nome" name="nome" type="text" autocomplete="name" required></div>
@@ -63,159 +57,170 @@
               <label class="chip"><input type="radio" name="grupo-0" value="Outro" required><span>Outro</span></label>
             </div>
           </fieldset>
-          <button class="btn full" type="submit">Enviar e continuar no WhatsApp</button>
+          <button class="btn full" type="submit"><span>Enviar e continuar no WhatsApp</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
           <p class="form-ok" role="status" hidden>Abrimos o WhatsApp em uma nova aba para você continuar a conversa.</p>
           
         </form>
       </div>
+    </div>
   </section>
 
-  <section class="sec" id="situacoes">
+  <section class="sec sec-tone" id="situacoes">
     <div class="wrap">
-      <div class="g sec-head">
+      <header class="head head-center">
+        <p class="pill">Duas situações que pedem resposta</p>
         <h2 class="rv">Notificação ambiental e financiamento podem exigir a regularização do imóvel</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Quando surge uma notificação ou o banco pede comprovação de regularidade ambiental, é preciso entender primeiro quais documentos e pendências estão envolvidos.</p>
-      </div>
-      <div class="duo">
-        <div class="tile-teal rv" style="--d:0">
-          <h3>Recebeu notificação ou embargo?</h3>
-          <p>Uma notificação por desmatamento ou outra intervenção precisa ser analisada junto com os documentos, os cadastros e a situação ambiental da propriedade.</p>
-          <a class="btn" href="#contato">Quero avaliar minha notificação</a>
-        </div>
-        <div class="tile-seg rv" style="--d:1">
-          <h3>Precisa de regularidade ambiental para o financiamento?</h3>
-          <p>Se o banco pediu CAR, DAI ou outra comprovação ambiental, a análise identifica o que já está regular, o que precisa ser atualizado e quais documentos ainda faltam.</p>
-          <a class="btn btn-ink" href="#contato">Preciso regularizar para o financiamento</a>
-        </div>
-      </div>
+      </header>
+      <ul class="grid2 duo">
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 3 20h18z"/><path d="M12 10v5M12 17.4v.2"/></svg></span><h3>Recebeu notificação ou embargo?</h3><p>Uma notificação por desmatamento ou outra intervenção precisa ser analisada junto com os documentos, os cadastros e a situação ambiental da propriedade.</p><a class="btn" href="#contato"><span>Quero avaliar minha notificação</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5M5 9v9M9.500 9v9M14.500 9v9M19 9v9M3 20h18"/></svg></span><h3>Precisa de regularidade ambiental para o financiamento?</h3><p>Se o banco pediu CAR, DAI ou outra comprovação ambiental, a análise identifica o que já está regular, o que precisa ser atualizado e quais documentos ainda faltam.</p><a class="btn" href="#contato"><span>Preciso regularizar para o financiamento</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></li>
+      </ul>
     </div>
   </section>
 
   <section class="sec" id="sinais">
     <div class="wrap">
-      <div class="g sec-head">
+      <header class="head head-center">
+        <p class="pill">Sinais de atenção na sua propriedade</p>
         <h2 class="rv">Pendências ambientais podem gerar sanções ou limitar os planos para a propriedade</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">CAR inconsistente, uso de água sem documentação ou áreas que precisam de análise podem aparecer justamente quando o produtor busca crédito, amplia a atividade ou precisa responder a uma fiscalização.</p>
-      </div>
-      <ul class="signals">
-        <li class="tile-tone rv" style="--d:0"><h3>CAR desatualizado ou com inconsistências</h3><p>O Cadastro Ambiental Rural precisa representar corretamente a situação do imóvel e pode exigir retificação ou regularização.</p></li>
-        <li class="tile-tone-2 rv" style="--d:1"><h3>Uso de água sem definição documental</h3><p>Captação em poços, cursos d'água ou outras fontes precisa ter a situação verificada para identificar a regularização aplicável.</p></li>
-        <li class="pic rv" style="--d:2"><img class="cover" src="../assets/fotos/rur-pivo.webp" alt="Pivô central de irrigação sobre uma lavoura" width="1400" height="1000" loading="lazy" decoding="async"></li>
-        <li class="tile-teal rv" style="--d:2"><h3>APP ou Reserva Legal que exige análise</h3><p>Áreas de Preservação Permanente e Reserva Legal podem precisar de diagnóstico e definição das medidas necessárias para regularização.</p></li>
-        <li class="tile-teal rv" style="--d:3"><h3>Supressão de vegetação que precisa de verificação</h3><p>Limpeza de área, retirada de vegetação ou outras intervenções precisam ser avaliadas antes da execução quando houver exigências ambientais aplicáveis.</p></li>
-        <li class="pic rv" style="--d:1"><img class="cover" src="../assets/fotos/rur-vereda.webp" alt="Vereda com buritis e curso d'água no Cerrado" width="1400" height="1000" loading="lazy" decoding="async"></li>
-        <li class="tile-tone rv" style="--d:0"><h3>Notificação, embargo ou exigência ambiental</h3><p>Uma comunicação do órgão ambiental pode exigir documentos, análise técnica ou medidas de regularização específicas para o imóvel.</p></li>
-        <li class="tile-tone-2 rv" style="--d:1"><h3>Documentos e processos sem organização</h3><p>CAR, DAI, outorgas, licenças, mapas e demais documentos precisam estar organizados para reduzir inconsistências e retrabalho.</p></li>
+      </header>
+      <ul class="grid3">
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span><h3>CAR desatualizado ou com inconsistências</h3><p>O Cadastro Ambiental Rural precisa representar corretamente a situação do imóvel e pode exigir retificação ou regularização.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg></span><h3>Uso de água sem definição documental</h3><p>Captação em poços, cursos d'água ou outras fontes precisa ter a situação verificada para identificar a regularização aplicável.</p></li>
+        <li class="card tab rv" style="--d:2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14"/><path d="M5 19c3-5 6-8 10-10"/></svg></span><h3>APP ou Reserva Legal que exige análise</h3><p>Áreas de Preservação Permanente e Reserva Legal podem precisar de diagnóstico e definição das medidas necessárias para regularização.</p></li>
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21v-6M12 4l4 7h-2l3 4H7l3-4H8z"/></svg></span><h3>Supressão de vegetação que precisa de verificação</h3><p>Limpeza de área, retirada de vegetação ou outras intervenções precisam ser avaliadas antes da execução quando houver exigências ambientais aplicáveis.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 3 20h18z"/><path d="M12 10v5M12 17.4v.2"/></svg></span><h3>Notificação, embargo ou exigência ambiental</h3><p>Uma comunicação do órgão ambiental pode exigir documentos, análise técnica ou medidas de regularização específicas para o imóvel.</p></li>
+        <li class="card tab rv" style="--d:2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><h3>Documentos e processos sem organização</h3><p>CAR, DAI, outorgas, licenças, mapas e demais documentos precisam estar organizados para reduzir inconsistências e retrabalho.</p></li>
       </ul>
-      <div class="g btn-row"><div class="on-axis rv"><a class="btn" href="#contato">Fale com um especialista</a></div></div>
+      <div class="cta-row rv"><a class="btn" href="#contato"><span>Fale com um especialista</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
     </div>
   </section>
 
-  <section class="sec field-teal" id="servicos">
+  <section class="sec sec-tone sec-round" id="servicos">
     <div class="wrap">
-      <div class="g sec-head">
+      <header class="head head-center">
+        <p class="pill">Como podemos ajudar</p>
         <h2 class="rv">CAR, DAI, água, APP e regularização ambiental do imóvel rural</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Cada propriedade tem uma situação diferente. O trabalho considera o uso do imóvel, os recursos hídricos, os cadastros existentes e as pendências identificadas.</p>
-      </div>
-      <div class="g services">
-        <div class="services-photo rv"><img class="cover" src="../assets/fotos/rur-soja.webp" alt="Plantação de soja em fileiras até o horizonte" width="1400" height="1000" loading="lazy" decoding="async"></div>
-        <ul class="services-list">
-          <li class="rv" style="--d:0"><h3>CAR e regularização de imóveis rurais</h3><p>Cadastro, retificação e regularização do Cadastro Ambiental Rural, com análise da situação do imóvel.</p></li>
-          <li class="rv" style="--d:1"><h3>Declaração Ambiental do Imóvel (DAI)</h3><p>Elaboração e acompanhamento da Declaração Ambiental do Imóvel conforme a legislação vigente.</p></li>
-          <li class="rv" style="--d:2"><h3>Outorga e uso da água</h3><p>Apoio para regularização do uso de recursos hídricos, incluindo captação e situações relacionadas ao lançamento de efluentes.</p></li>
-          <li class="rv" style="--d:0"><h3>Licenciamento de atividades rurais</h3><p>Orientação e condução dos processos de licenciamento ambiental aplicáveis às atividades desenvolvidas na propriedade.</p></li>
-          <li class="rv" style="--d:1"><h3>Regularização de APP e Reserva Legal</h3><p>Diagnóstico da situação, definição de estratégias e apoio técnico na regularização ambiental dessas áreas.</p></li>
-          <li class="rv" style="--d:2"><h3>PRAD e compensações ambientais</h3><p>Elaboração e acompanhamento de Planos de Recuperação de Áreas Degradadas e de demandas relacionadas a compensações ambientais.</p></li>
-          <li class="rv" style="--d:0"><h3>Estudos, relatórios e apoio técnico</h3><p>Emissão de laudos, diagnósticos, relatórios técnicos e suporte em demandas ambientais específicas da propriedade.</p></li>
+      </header>
+      <div class="services">
+        <div class="services-photo rv"><img src="../assets/fotos/rur-pivo.webp" alt="Pivô central de irrigação sobre uma lavoura" width="1400" height="1000" loading="lazy" decoding="async"></div>
+        <ul class="rows">
+          <li class="card side rv" style="--d:0"><div><h3>CAR e regularização de imóveis rurais</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span></div><p>Cadastro, retificação e regularização do Cadastro Ambiental Rural, com análise da situação do imóvel.</p></li>
+          <li class="card side rv" style="--d:1"><div><h3>Declaração Ambiental do Imóvel (DAI)</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span></div><p>Elaboração e acompanhamento da Declaração Ambiental do Imóvel conforme a legislação vigente.</p></li>
+          <li class="card side rv" style="--d:2"><div><h3>Outorga e uso da água</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg></span></div><p>Apoio para regularização do uso de recursos hídricos, incluindo captação e situações relacionadas ao lançamento de efluentes.</p></li>
+          <li class="card side rv" style="--d:0"><div><h3>Licenciamento de atividades rurais</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 15l2 2 4-4"/></svg></span></div><p>Orientação e condução dos processos de licenciamento ambiental aplicáveis às atividades desenvolvidas na propriedade.</p></li>
+          <li class="card side rv" style="--d:1"><div><h3>Regularização de APP e Reserva Legal</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14"/><path d="M5 19c3-5 6-8 10-10"/></svg></span></div><p>Diagnóstico da situação, definição de estratégias e apoio técnico na regularização ambiental dessas áreas.</p></li>
+          <li class="card side rv" style="--d:2"><div><h3>PRAD e compensações ambientais</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21v-6M12 4l4 7h-2l3 4H7l3-4H8z"/></svg></span></div><p>Elaboração e acompanhamento de Planos de Recuperação de Áreas Degradadas e de demandas relacionadas a compensações ambientais.</p></li>
+          <li class="card side rv" style="--d:0"><div><h3>Estudos, relatórios e apoio técnico</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.800 3h10.400a2 2 0 0 0 1.800-3l-5-9V3"/><path d="M7.500 15h9"/></svg></span></div><p>Emissão de laudos, diagnósticos, relatórios técnicos e suporte em demandas ambientais específicas da propriedade.</p></li>
         </ul>
-        <a class="btn" href="#contato">Quero avaliar a situação do meu imóvel</a>
       </div>
+      <div class="cta-row rv"><a class="btn" href="#contato"><span>Quero avaliar a situação do meu imóvel</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
     </div>
   </section>
 
-  <section class="sec field-tone" id="como-funciona">
+  <section class="sec" id="como-funciona">
     <div class="wrap">
-      <div class="g sec-head">
+      <header class="head head-center">
+        <p class="pill">Como funciona</p>
         <h2 class="rv">Primeiro identificamos as pendências. Depois definimos o que precisa ser regularizado</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">A análise parte da situação real da propriedade, dos documentos disponíveis e do objetivo do proprietário.</p>
-      </div>
+      </header>
       <ol class="steps">
-        <li class="rv" style="--i:0"><h3>01. Avaliação inicial da situação do imóvel</h3><p>A equipe entende a localização, o uso da propriedade, os documentos existentes e o motivo que levou ao contato.</p><span class="tag">Primeira avaliação sem compromisso</span></li>
-        <li class="rv" style="--i:1"><h3>02. Diagnóstico das pendências</h3><p>CAR, DAI, áreas protegidas, uso da água, licenças e outros documentos são analisados conforme a demanda.</p></li>
-        <li class="rv" style="--i:2"><h3>03. Condução da regularização</h3><p>A Elementar prepara os documentos e acompanha as etapas previstas no escopo junto aos órgãos competentes.</p></li>
-        <li class="rv" style="--i:3"><h3>04. Acompanhamento até as entregas previstas</h3><p>A equipe acompanha o processo contratado e orienta sobre documentos, exigências ou complementações que surgirem durante o andamento.</p></li>
+        <li class="rv" style="--d:0"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>01. Avaliação inicial da situação do imóvel</h3><p>A equipe entende a localização, o uso da propriedade, os documentos existentes e o motivo que levou ao contato.</p><span class="tag">Primeira avaliação sem compromisso</span></li>
+        <li class="rv" style="--d:1"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.500-4.500"/></svg></span><h3>02. Diagnóstico das pendências</h3><p>CAR, DAI, áreas protegidas, uso da água, licenças e outros documentos são analisados conforme a demanda.</p></li>
+        <li class="rv" style="--d:2"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><h3>03. Condução da regularização</h3><p>A Elementar prepara os documentos e acompanha as etapas previstas no escopo junto aos órgãos competentes.</p></li>
+        <li class="rv" style="--d:3"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M9 15l2 2 4-4"/></svg></span><h3>04. Acompanhamento até as entregas previstas</h3><p>A equipe acompanha o processo contratado e orienta sobre documentos, exigências ou complementações que surgirem durante o andamento.</p></li>
       </ol>
-      <div class="steps-cta rv"><a class="btn" href="#contato">Solicitar avaliação inicial</a></div>
+      <div class="cta-row rv"><a class="btn" href="#contato"><span>Solicitar avaliação inicial</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
     </div>
   </section>
 
-  <section class="sec field-seg" id="por-que">
-    <div class="wrap">
-      <div class="g sec-head">
+  <section class="sec sec-tone sec-round" id="por-que">
+    <div class="wrap split split-why">
+      <div class="why-intro">
+      <header class="head">
+        <p class="pill">Por que contar com a Elementar?</p>
         <h2 class="rv">Uma análise feita para a realidade do seu imóvel e do que você pretende fazer nele</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Regularizar uma propriedade exige olhar para o uso da terra, a documentação existente, os recursos naturais e os objetivos do proprietário.</p>
+      </header>
+        <div class="rv" style="--d:2"><a class="btn" href="#contato"><span>Fale com a Elementar</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
       </div>
-      <ul class="why" style="--cols:3">
-        <li class="rv" style="--d:0"><h3>Atendimento técnico especializado</h3><p>Equipe experiente e atualizada com a legislação ambiental aplicável em Goiás.</p></li>
-        <li class="rv" style="--d:1"><h3>Soluções personalizadas para a realidade do imóvel</h3><p>A análise considera o perfil da propriedade, a situação encontrada e os objetivos de uso e produção.</p></li>
-        <li class="rv" style="--d:2"><h3>Apoio em processos e documentações</h3><p>Da análise inicial às entregas previstas, com acompanhamento técnico dos documentos e das etapas contratadas.</p></li>
-        <li class="rv" style="--d:0"><h3>Mais organização, prevenção de riscos e segurança jurídica</h3><p>Ter cadastros, processos e obrigações ambientais organizados reduz o risco de encontrar pendências quando for preciso produzir, financiar ou ampliar.</p></li>
-        <li class="rv" style="--d:1"><h3>Atendimento em todo o estado</h3><p>A Elementar atende propriedades rurais e empreendimentos do agronegócio em Goiás, inclusive no interior.</p></li>
-        <li class="why-cta rv" style="--d:2"><a class="btn btn-ink" href="#contato">Fale com a Elementar</a></li>
+      <ul class="grid2 grid2-odd">
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3.500 3.500 0 0 1 0 7M21 20a6 6 0 0 0-4-5.600"/></svg></span><h3>Atendimento técnico especializado</h3><p>Equipe experiente e atualizada com a legislação ambiental aplicável em Goiás.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.500"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span><h3>Soluções personalizadas para a realidade do imóvel</h3><p>A análise considera o perfil da propriedade, a situação encontrada e os objetivos de uso e produção.</p></li>
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><h3>Apoio em processos e documentações</h3><p>Da análise inicial às entregas previstas, com acompanhamento técnico dos documentos e das etapas contratadas.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.500-3.200 8-8 9-4.800-1-8-4.500-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Mais organização, prevenção de riscos e segurança jurídica</h3><p>Ter cadastros, processos e obrigações ambientais organizados reduz o risco de encontrar pendências quando for preciso produzir, financiar ou ampliar.</p></li>
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></svg></span><h3>Atendimento em todo o estado</h3><p>A Elementar atende propriedades rurais e empreendimentos do agronegócio em Goiás, inclusive no interior.</p></li>
       </ul>
-      
     </div>
   </section>
 
-  <section class="sec" id="experiencia" style="padding-bottom:0">
-    <div class="wrap g proof-top">
-      <div class="proof-photo rv"><img class="cover" src="../assets/fotos/rur-cerrado.webp" alt="Vegetação de campo sujo do Cerrado" width="1400" height="1000" loading="lazy" decoding="async"></div>
-      <div class="proof-text">
+  <section class="sec" id="experiencia">
+    <div class="wrap split">
+      <div>
+      <header class="head">
+        <p class="pill">Experiência com imóveis rurais</p>
         <h2 class="rv">Propriedades rurais que já contaram com a Elementar</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Atuamos com proprietários rurais e empreendimentos do agronegócio na identificação de pendências e na condução de soluções técnicas para adequação ambiental.</p>
+      </header>
+        
+      </div>
+      <div class="stats">
+        <p class="stats-label">Experiência em números</p>
+        <p class="stat card rv" style="--d:0"><b>8</b><span>anos de atuação</span></p>
+        <p class="stat card rv" style="--d:1"><b>+1.000</b><span>empresas atendidas</span></p>
+        <p class="stat card rv" style="--d:2"><b>+3.000</b><span>estudos e regularizações ambientais realizados</span></p>
         
       </div>
     </div>
-    <div class="figures field-teal">
-      <div class="wrap g">
-        <p class="figures-label rv">Experiência em números</p>
-        <p class="figure rv" style="--d:0"><b>8</b><span>anos de atuação</span></p>
-        <p class="figure rv" style="--d:1"><b>+1.000</b><span>empresas atendidas</span></p>
-        <p class="figure rv" style="--d:2"><b>+3.000</b><span>estudos e regularizações ambientais realizados</span></p>
-        <span class="todo">Números do site institucional da Elementar. Validar com o cliente</span>
-      </div>
-    </div>
   </section>
 
-  <section id="duvidas">
-    <div class="faq-head field-seg">
-      <div class="wrap">
-      <div class="g sec-head">
+  <section class="sec sec-join" id="duvidas">
+    <div class="wrap wrap-narrow">
+      <header class="head head-center">
+        <p class="pill">Dúvidas frequentes</p>
         <h2 class="rv">O que costuma gerar dúvida na regularização ambiental rural</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">A resposta muda conforme a situação do imóvel, os documentos disponíveis e o tipo de pendência encontrada.</p>
-      </div>
+      </header>
+      <div class="faq">
+        <details class="card rv" open><summary><h3>Recebi uma notificação de desmatamento. O que fazer?</h3><i aria-hidden="true"></i></summary><p>Primeiro, é preciso entender exatamente o que foi apontado. A análise considera a área indicada, a documentação do imóvel, os cadastros existentes e o conteúdo da notificação antes de definir os próximos passos.</p></details>
+        <details class="card rv" open><summary><h3>O banco pediu regularidade ambiental. Por onde começo?</h3><i aria-hidden="true"></i></summary><p>Comece pelos documentos exigidos e pela situação atual da propriedade. CAR, DAI e outras comprovações ambientais podem entrar nessa análise conforme a exigência do financiamento.</p></details>
+        <details class="card rv"><summary><h3>O que é a DAI?</h3><i aria-hidden="true"></i></summary><p>A DAI é a Declaração Ambiental do Imóvel, utilizada em procedimentos de regularização ambiental da propriedade. A situação do imóvel deve ser analisada para identificar como a declaração se aplica ao caso.</p></details>
+        <details class="card rv"><summary><h3>A DAI precisa de responsável técnico?</h3><i aria-hidden="true"></i></summary><p>A Instrução Normativa SEMAD nº 11/2026 estabelece regras para a vinculação de responsável técnico à Declaração Ambiental do Imóvel quando sua elaboração ocorre por profissional legalmente habilitado.</p></details>
+        <details class="card rv"><summary><h3>Preciso de outorga para o meu poço ou represa?</h3><i aria-hidden="true"></i></summary><p>Depende da forma de captação, do uso da água e das características da estrutura existente. A situação precisa ser avaliada para identificar qual documentação ou regularização se aplica ao caso.</p></details>
+        <details class="card rv"><summary><h3>Vocês atendem no interior?</h3><i aria-hidden="true"></i></summary><p>Sim. A Elementar atende propriedades rurais em todo o estado de Goiás, inclusive no interior.</p></details>
+        <details class="card rv"><summary><h3>Quanto tempo leva?</h3><i aria-hidden="true"></i></summary><p>O prazo depende do tipo de demanda, da documentação disponível, das pendências encontradas e do tempo de análise do órgão responsável. Prazos e aprovações dependem dos órgãos competentes e não podem ser garantidos.</p></details>
       </div>
     </div>
-    <dl class="faq">
-      <div><div class="wrap g rv"><dt>Recebi uma notificação de desmatamento. O que fazer?</dt><dd>Primeiro, é preciso entender exatamente o que foi apontado. A análise considera a área indicada, a documentação do imóvel, os cadastros existentes e o conteúdo da notificação antes de definir os próximos passos.</dd></div></div>
-      <div><div class="wrap g rv"><dt>O banco pediu regularidade ambiental. Por onde começo?</dt><dd>Comece pelos documentos exigidos e pela situação atual da propriedade. CAR, DAI e outras comprovações ambientais podem entrar nessa análise conforme a exigência do financiamento.</dd></div></div>
-      <div><div class="wrap g rv"><dt>O que é a DAI?</dt><dd>A DAI é a Declaração Ambiental do Imóvel, utilizada em procedimentos de regularização ambiental da propriedade. A situação do imóvel deve ser analisada para identificar como a declaração se aplica ao caso.</dd></div></div>
-      <div><div class="wrap g rv"><dt>A DAI precisa de responsável técnico?</dt><dd>A Instrução Normativa SEMAD nº 11/2026 estabelece regras para a vinculação de responsável técnico à Declaração Ambiental do Imóvel quando sua elaboração ocorre por profissional legalmente habilitado.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Preciso de outorga para o meu poço ou represa?</dt><dd>Depende da forma de captação, do uso da água e das características da estrutura existente. A situação precisa ser avaliada para identificar qual documentação ou regularização se aplica ao caso.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Vocês atendem no interior?</dt><dd>Sim. A Elementar atende propriedades rurais em todo o estado de Goiás, inclusive no interior.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Quanto tempo leva?</dt><dd>O prazo depende do tipo de demanda, da documentação disponível, das pendências encontradas e do tempo de análise do órgão responsável. Prazos e aprovações dependem dos órgãos competentes e não podem ser garantidos.</dd></div></div>
-    </dl>
   </section>
 
-  <section class="sec field-teal" id="contato">
-    <div class="wrap g final">
-      <h2 class="rv">Mostre o que precisa ser resolvido no seu imóvel</h2>
-      <div class="final-text">
+  <section class="final" id="contato">
+    <div class="wrap">
+      <div class="card final-card">
+        <div class="final-text">
+      <header class="head">
+        <p class="pill">Ficou na dúvida?</p>
+        <h2 class="rv">Mostre o que precisa ser resolvido no seu imóvel</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">CAR, DAI, água, notificação, supressão de vegetação ou exigência para financiamento. A equipe avalia a situação inicial e orienta sobre a regularização aplicável.</p>
-        <div class="rv" style="--d:2"><a class="btn" href="#form-final">Fale com um especialista</a></div>
-        <div class="final-photo rv" style="--d:3"><img class="cover" src="../assets/licenciamento-ambiental.webp" alt="Equipe da Elementar Soluções Ambientais" width="530" height="531" loading="lazy" decoding="async"></div>
-      </div>
-      <div class="form form-paper rv" id="form-final">
+      </header>
+          <div class="rv" style="--d:2"><a class="btn" href="#form-final"><span>Fale com um especialista</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
+          <ul class="contacts rv" style="--d:3">
+            <li><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></span><a href="tel:+556232429208">(62) 3242-9208</a></li>
+            <li><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><a href="mailto:comercial@elementarambiental.com">comercial@elementarambiental.com</a></li>
+          </ul>
+        </div>
+        <div class="form card tab rv" id="form-final">
         
         <form data-wa="Olá! Preciso regularizar a parte ambiental do meu imóvel rural. [RUR]" aria-label="Conte o que precisa regularizar no imóvel" novalidate>
           <div><label for="form-final-nome">Nome</label><input id="form-final-nome" name="nome" type="text" autocomplete="name" required></div>
@@ -233,30 +238,24 @@
               <label class="chip"><input type="radio" name="grupo-0" value="Outro" required><span>Outro</span></label>
             </div>
           </fieldset>
-          <button class="btn full" type="submit">Enviar e continuar no WhatsApp</button>
+          <button class="btn full" type="submit"><span>Enviar e continuar no WhatsApp</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
           <p class="form-ok" role="status" hidden>Abrimos o WhatsApp em uma nova aba para você continuar a conversa.</p>
           
         </form>
       </div>
+      </div>
     </div>
+    <footer class="foot wrap">
+      <div class="foot-grid">
+        <div><img src="../assets/logo-elementar-branca.svg" alt="Elementar Soluções Ambientais" width="2081" height="512" loading="lazy"></div>
+        <p><strong>Elementar Soluções Ambientais</strong>CNPJ 35.085.912/0001-98<br><a href="mailto:comercial@elementarambiental.com">comercial@elementarambiental.com</a><br><a href="tel:+556232429208">(62) 3242-9208</a></p>
+        <p><strong>Endereço:</strong>Rua 03, número 800, Edifício Office Tower, salas 104/105<br>CEP 74115-050, Setor Oeste, Goiânia, Goiás</p>
+      </div>
+      <p class="foot-notice"><strong>Informação importante</strong>A Elementar é uma consultoria ambiental privada e independente, sem vínculo com órgãos públicos. Prazos, licenças e aprovações dependem da análise dos órgãos competentes e não são garantidos.</p>
+      <p class="foot-credits">Fotografias provisórias do protótipo: Entardecer no campo, Unsplash · Nic McPhee from Morris, MN, USA, CC BY-SA 2.0.</p>
+    </footer>
   </section>
 </main>
-
-<footer class="foot">
-  <div class="wrap">
-    <div class="g foot-top">
-      <div class="foot-logo"><img src="../assets/logo-elementar-branca.svg" alt="Elementar Soluções Ambientais" width="2081" height="512" loading="lazy"></div>
-      <p class="foot-col"><strong>Elementar Soluções Ambientais</strong>CNPJ 35.085.912/0001-98</p>
-      <p class="foot-col"><strong>Endereço:</strong>Rua 03, número 800, Edifício Office Tower, salas 104/105<br>CEP 74115-050, Setor Oeste, Goiânia, Goiás</p>
-    </div>
-    <a class="foot-tel" href="tel:+556232429208">(62) 3242-9208</a>
-    <a class="foot-mail" href="mailto:comercial@elementarambiental.com">comercial@elementarambiental.com</a>
-    <div class="g foot-notice">
-      <div><strong>Informação importante</strong>A Elementar é uma consultoria ambiental privada e independente, sem vínculo com órgãos públicos. Prazos, licenças e aprovações dependem da análise dos órgãos competentes e não são garantidos.</div>
-      <p>Fotografias provisórias do protótipo: Tiago Firmino Boaven…, CC BY 3.0 · Tiago Firmino Boaven…, CC BY 3.0 · Entardecer no campo, Unsplash · Andreza Oliveira Borges, CC BY-SA 3.0 · Nic McPhee from Morris, MN, USA, CC BY-SA 2.0 · Vitor 1234, CC BY-SA 3.0 · Coloradogoias, CC BY-SA 3.0.</p>
-    </div>
-  </div>
-</footer>
-<script src="../assets/main.js" defer></script>
+<script src="../assets/main.js?v=2" defer></script>
 </body>
 </html>

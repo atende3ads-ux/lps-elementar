@@ -9,43 +9,37 @@
 <link rel="icon" href="../assets/logo-elementar.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/v2.css?v=2">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="top-logo" href="#" aria-label="Elementar Soluções Ambientais"><img src="../assets/logo-elementar.svg" alt="Elementar Soluções Ambientais" width="2081" height="512"></a>
-    <div class="top-right">
-      <a class="top-tel" href="tel:+556232429208">(62) 3242-9208</a>
-      <a class="btn" href="#form-hero">Solicite uma avaliação</a>
-    </div>
+    <a class="top-logo" href="#" aria-label="Elementar Soluções Ambientais"><img src="../assets/logo-elementar-branca.svg" alt="Elementar Soluções Ambientais" width="2081" height="512"></a>
+    <nav class="top-nav" aria-label="Seções">
+      <a href="#servicos">Como podemos ajudar</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#por-que">Por que contar com a Elementar</a>
+    </nav>
+    <a class="top-tel" href="tel:+556232429208"><span class="top-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></span><span>(62) 3242-9208</span></a>
   </div>
 </header>
 
 <main>
-  <section class="wrap hero">
-    <div class="hero-main">
-      <div class="mosaic">
-        <div class="w2"><img class="cover" src="../assets/fotos/min-caminhao.webp" alt="Caminhão fora de estrada carregado em uma mina a céu aberto" width="1400" height="1000" fetchpriority="high"></div>
-        <div class="tile-seg" aria-hidden="true"></div>
-        <div class="m-hide"><img class="cover" src="../assets/fotos/min-escavadeira.webp" alt="Escavadeira trabalhando em uma pedreira" width="1400" height="1000" fetchpriority="high"></div>
-        <p class="tile-teal kicker">SOLUÇÕES AMBIENTAIS PARA MINERAÇÃO EM GOIÁS</p>
-        <div class="w2"><img class="cover" src="../assets/fotos/min-bancadas.webp" alt="Bancadas de uma cava de mineração a céu aberto" width="1400" height="1000" fetchpriority="high"></div>
-        <div class="tile-lime m-hide" aria-hidden="true"></div>
-      </div>
+  <section class="hero">
+    <div class="hero-photo" aria-hidden="true"><img src="../assets/fotos/min-caminhao.webp" alt="" width="1400" height="1000" fetchpriority="high"></div>
+    <div class="wrap hero-grid">
       <div class="hero-copy">
+        <p class="pill"><span class="pill-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 19l6-10 4 6 2-3 6 7z"/></svg></span>SOLUÇÕES AMBIENTAIS PARA MINERAÇÃO EM GOIÁS</p>
         <h1>Licenciamento ambiental para mineração em Goiás</h1>
-        <div class="hero-sub">
-          <p>Licenciamento, ampliações, renovações, estudos, PRAD e condicionantes para minas, pedreiras e operações minerárias, com suporte técnico junto à ANM e aos órgãos ambientais.</p>
-          <div class="hero-cta">
-            <a class="btn" href="#form-hero">Solicite uma avaliação</a>
-            
-          </div>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="lede">Licenciamento, ampliações, renovações, estudos, PRAD e condicionantes para minas, pedreiras e operações minerárias, com suporte técnico junto à ANM e aos órgãos ambientais.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#form-hero"><span>Solicite uma avaliação</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+          
         </div>
       </div>
-    </div>
-    <div class="form rv" id="form-hero">
+      <div class="form card tab rv" id="form-hero">
         <h2 class="form-title">Conte o que sua operação precisa resolver</h2>
         <form data-wa="Olá! Preciso de apoio ambiental para uma operação de mineração. [MIN]" aria-label="Conte o que sua operação precisa resolver" novalidate>
           <div><label for="form-hero-nome">Nome</label><input id="form-hero-nome" name="nome" type="text" autocomplete="name" required></div>
@@ -72,139 +66,156 @@
               <label class="chip"><input type="radio" name="grupo-1" value="Outro" required><span>Outro</span></label>
             </div>
           </fieldset>
-          <button class="btn full" type="submit">Enviar e continuar no WhatsApp</button>
+          <button class="btn full" type="submit"><span>Enviar e continuar no WhatsApp</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
           <p class="form-ok" role="status" hidden>Abrimos o WhatsApp em uma nova aba para você continuar a conversa.</p>
           
         </form>
       </div>
+    </div>
   </section>
 
-  <section class="sec" id="experiencia" style="padding-bottom:0">
-    <div class="wrap g proof-top">
-      <div class="proof-photo rv"><img class="cover" src="../assets/fotos/min-cava-serra.webp" alt="Cava de mineração cercada por serras" width="1400" height="1000" loading="lazy" decoding="async"></div>
-      <div class="proof-text">
+  <section class="sec sec-tone" id="experiencia">
+    <div class="wrap split">
+      <div>
+      <header class="head">
+        <p class="pill">Experiência com operações minerárias</p>
         <h2 class="rv">Processos ambientais que acompanham a operação, não só a licença</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Atuamos na adequação ambiental de minas, pedreiras e outros empreendimentos do setor, com suporte em licenciamento, estudos, monitoramentos, recuperação de áreas e atendimento às exigências da operação.</p>
+      </header>
         <div class="clients rv" style="--d:2">
           <p class="clients-label">Empreendimentos atendidos</p>
           
           <span class="todo">Inserir projetos, minas, pedreiras ou empreendimentos</span>
         </div>
       </div>
-    </div>
-    <div class="figures field-teal">
-      <div class="wrap g">
-        <p class="figures-label rv">Experiência em números</p>
-        <p class="figure rv" style="--d:0"><b>8</b><span>anos de atuação</span></p>
-        <p class="figure rv" style="--d:1"><b>+1.000</b><span>empresas atendidas</span></p>
-        <p class="figure rv" style="--d:2"><b>+3.000</b><span>estudos e regularizações ambientais realizados</span></p>
-        <span class="todo">Números do site institucional da Elementar. Validar com o cliente</span>
+      <div class="stats">
+        <p class="stats-label">Experiência em números</p>
+        <p class="stat card rv" style="--d:0"><b>8</b><span>anos de atuação</span></p>
+        <p class="stat card rv" style="--d:1"><b>+1.000</b><span>empresas atendidas</span></p>
+        <p class="stat card rv" style="--d:2"><b>+3.000</b><span>estudos e regularizações ambientais realizados</span></p>
+        
       </div>
     </div>
   </section>
 
   <section class="sec" id="sinais">
     <div class="wrap">
-      <div class="g sec-head">
+      <header class="head head-center">
+        <p class="pill">Sinais de atenção na sua operação</p>
         <h2 class="rv">Pendências ambientais podem colocar a continuidade da operação em risco</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Licença fora da validade, condicionantes vencidas, reclamações sobre poeira e ruído ou áreas sem recuperação podem gerar sanções, autuações e até interrupção das atividades.</p>
-      </div>
-      <ul class="signals">
-        <li class="tile-tone rv" style="--d:0"><h3>Licença vencida ou inexistente</h3><p>Operação sem licença válida ou funcionando em desacordo com o que foi autorizado precisa ter a situação avaliada.</p></li>
-        <li class="tile-tone-2 rv" style="--d:1"><h3>Condicionantes pendentes</h3><p>Exigências previstas no licenciamento ainda não atendidas dentro dos prazos estabelecidos.</p></li>
-        <li class="pic rv" style="--d:2"><img class="cover" src="../assets/fotos/min-cava-caminhao.webp" alt="Caminhão em uma estrada de acesso dentro da cava" width="1400" height="1000" loading="lazy" decoding="async"></li>
-        <li class="tile-teal rv" style="--d:2"><h3>Poeira, ruído e outras emissões</h3><p>Reclamações da comunidade, parâmetros sem acompanhamento ou controles insuficientes podem aumentar o risco de autuações.</p></li>
-        <li class="tile-teal rv" style="--d:3"><h3>Áreas degradadas sem recuperação</h3><p>Frentes de lavra, pilhas ou acessos sem recuperação ambiental adequada podem exigir medidas específicas.</p></li>
-        <li class="pic rv" style="--d:1"><img class="cover" src="../assets/fotos/min-escavadeira.webp" alt="Escavadeira carregando material em frente de lavra" width="1400" height="1000" loading="lazy" decoding="async"></li>
-        <li class="tile-tone rv" style="--d:0"><h3>Monitoramentos ambientais pendentes</h3><p>Qualidade da água, efluentes, ruído, poeira e outros parâmetros podem precisar de acompanhamento contínuo.</p></li>
-        <li class="tile-tone-2 rv" style="--d:1"><h3>Exigências dos órgãos ambientais ou da ANM</h3><p>Pedidos de informações, atualizações documentais ou novas solicitações podem exigir suporte técnico para manter os processos em andamento.</p></li>
+      </header>
+      <ul class="grid3">
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 3 20h18z"/><path d="M12 10v5M12 17.4v.2"/></svg></span><h3>Licença vencida ou inexistente</h3><p>Operação sem licença válida ou funcionando em desacordo com o que foi autorizado precisa ter a situação avaliada.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17"/></svg></span><h3>Condicionantes pendentes</h3><p>Exigências previstas no licenciamento ainda não atendidas dentro dos prazos estabelecidos.</p></li>
+        <li class="card tab rv" style="--d:2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9h10a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3M3 19h7"/></svg></span><h3>Poeira, ruído e outras emissões</h3><p>Reclamações da comunidade, parâmetros sem acompanhamento ou controles insuficientes podem aumentar o risco de autuações.</p></li>
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 19l6-10 4 6 2-3 6 7z"/></svg></span><h3>Áreas degradadas sem recuperação</h3><p>Frentes de lavra, pilhas ou acessos sem recuperação ambiental adequada podem exigir medidas específicas.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/><circle cx="12" cy="18" r="1"/></svg></span><h3>Monitoramentos ambientais pendentes</h3><p>Qualidade da água, efluentes, ruído, poeira e outros parâmetros podem precisar de acompanhamento contínuo.</p></li>
+        <li class="card tab rv" style="--d:2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><h3>Exigências dos órgãos ambientais ou da ANM</h3><p>Pedidos de informações, atualizações documentais ou novas solicitações podem exigir suporte técnico para manter os processos em andamento.</p></li>
       </ul>
-      <div class="g btn-row"><div class="on-axis rv"><a class="btn" href="#contato">Solicite uma avaliação</a></div></div>
+      <div class="cta-row rv"><a class="btn" href="#contato"><span>Solicite uma avaliação</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
     </div>
   </section>
 
-  <section class="sec field-teal" id="servicos">
+  <section class="sec sec-tone sec-round" id="servicos">
     <div class="wrap">
-      <div class="g sec-head">
+      <header class="head head-center">
+        <p class="pill">Como podemos ajudar</p>
         <h2 class="rv">Da licença ao controle dos impactos da operação minerária</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">A atuação pode envolver licenciamento, estudos, monitoramentos, recuperação de áreas e atendimento às obrigações que continuam durante a operação.</p>
-      </div>
-      <div class="g services">
-        <div class="services-photo rv"><img class="cover" src="../assets/fotos/min-pedreira.webp" alt="Escavadeira vermelha no fundo de uma pedreira de calcário" width="1400" height="1000" loading="lazy" decoding="async"></div>
-        <ul class="services-list">
-          <li class="rv" style="--d:0"><h3>Licenciamento ambiental</h3><p>Condução de processos de licenciamento, ampliações e renovações junto aos órgãos competentes.</p></li>
-          <li class="rv" style="--d:1"><h3>Estudos e relatórios técnicos</h3><p>Elaboração de EIA/RIMA, RCA, PCA e outros estudos ambientais exigidos para o empreendimento.</p></li>
-          <li class="rv" style="--d:2"><h3>Controle de poeira, ruído e emissões</h3><p>Diagnóstico, monitoramento e proposição de medidas para reduzir impactos na operação e no entorno.</p></li>
-          <li class="rv" style="--d:0"><h3>PRAD e recuperação de áreas degradadas</h3><p>Elaboração e acompanhamento de Planos de Recuperação de Áreas Degradadas e apoio em compensações ambientais.</p></li>
-          <li class="rv" style="--d:1"><h3>Atendimento a condicionantes</h3><p>Acompanhamento do cumprimento das condicionantes das licenças e autorizações ambientais, com organização de evidências e relatórios.</p></li>
-          <li class="rv" style="--d:2"><h3>Assessoria junto à ANM e aos órgãos ambientais</h3><p>Suporte técnico em processos e tratativas com a ANM e demais órgãos ambientais, com orientação sobre normas e exigências aplicáveis.</p></li>
+      </header>
+      <div class="services">
+        <div class="services-photo rv"><img src="../assets/fotos/min-pedreira.webp" alt="Escavadeira no fundo de uma pedreira de calcário" width="1400" height="1000" loading="lazy" decoding="async"></div>
+        <ul class="rows">
+          <li class="card side rv" style="--d:0"><div><h3>Licenciamento ambiental</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 15l2 2 4-4"/></svg></span></div><p>Condução de processos de licenciamento, ampliações e renovações junto aos órgãos competentes.</p></li>
+          <li class="card side rv" style="--d:1"><div><h3>Estudos e relatórios técnicos</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.800 3h10.400a2 2 0 0 0 1.800-3l-5-9V3"/><path d="M7.500 15h9"/></svg></span></div><p>Elaboração de EIA/RIMA, RCA, PCA e outros estudos ambientais exigidos para o empreendimento.</p></li>
+          <li class="card side rv" style="--d:2"><div><h3>Controle de poeira, ruído e emissões</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9h10a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3M3 19h7"/></svg></span></div><p>Diagnóstico, monitoramento e proposição de medidas para reduzir impactos na operação e no entorno.</p></li>
+          <li class="card side rv" style="--d:0"><div><h3>PRAD e recuperação de áreas degradadas</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21v-6M12 4l4 7h-2l3 4H7l3-4H8z"/></svg></span></div><p>Elaboração e acompanhamento de Planos de Recuperação de Áreas Degradadas e apoio em compensações ambientais.</p></li>
+          <li class="card side rv" style="--d:1"><div><h3>Atendimento a condicionantes</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17"/></svg></span></div><p>Acompanhamento do cumprimento das condicionantes das licenças e autorizações ambientais, com organização de evidências e relatórios.</p></li>
+          <li class="card side rv" style="--d:2"><div><h3>Assessoria junto à ANM e aos órgãos ambientais</h3><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span></div><p>Suporte técnico em processos e tratativas com a ANM e demais órgãos ambientais, com orientação sobre normas e exigências aplicáveis.</p></li>
         </ul>
-        <a class="btn" href="#contato">Quero avaliar minha operação</a>
       </div>
+      <div class="cta-row rv"><a class="btn" href="#contato"><span>Quero avaliar minha operação</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
     </div>
   </section>
 
-  <section class="sec field-tone" id="como-funciona">
+  <section class="sec" id="como-funciona">
     <div class="wrap">
-      <div class="g sec-head">
+      <header class="head head-center">
+        <p class="pill">Como funciona</p>
         <h2 class="rv">A situação ambiental da operação define os estudos e as próximas etapas</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">O trabalho começa pelo que já existe no empreendimento: licenças, documentos, condicionantes, monitoramentos e exigências em andamento.</p>
-      </div>
+      </header>
       <ol class="steps">
-        <li class="rv" style="--i:0"><h3>01. Avaliação inicial da situação ambiental</h3><p>A equipe entende a atividade, a localização, as licenças existentes, as pendências e o objetivo da operação.</p></li>
-        <li class="rv" style="--i:1"><h3>02. Diagnóstico e plano de trabalho</h3><p>São definidos os estudos, documentos, monitoramentos e processos que precisam ser tratados.</p></li>
-        <li class="rv" style="--i:2"><h3>03. Elaboração dos estudos e condução do processo</h3><p>A Elementar prepara os materiais previstos no escopo e acompanha as etapas junto aos órgãos competentes.</p></li>
-        <li class="rv" style="--i:3"><h3>04. Acompanhamento de condicionantes e monitoramentos</h3><p>Quando previsto no serviço, a equipe acompanha prazos, evidências, relatórios e parâmetros ambientais exigidos para a operação.</p></li>
+        <li class="rv" style="--d:0"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>01. Avaliação inicial da situação ambiental</h3><p>A equipe entende a atividade, a localização, as licenças existentes, as pendências e o objetivo da operação.</p></li>
+        <li class="rv" style="--d:1"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.500-4.500"/></svg></span><h3>02. Diagnóstico e plano de trabalho</h3><p>São definidos os estudos, documentos, monitoramentos e processos que precisam ser tratados.</p></li>
+        <li class="rv" style="--d:2"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><h3>03. Elaboração dos estudos e condução do processo</h3><p>A Elementar prepara os materiais previstos no escopo e acompanha as etapas junto aos órgãos competentes.</p></li>
+        <li class="rv" style="--d:3"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M9 15l2 2 4-4"/></svg></span><h3>04. Acompanhamento de condicionantes e monitoramentos</h3><p>Quando previsto no serviço, a equipe acompanha prazos, evidências, relatórios e parâmetros ambientais exigidos para a operação.</p></li>
       </ol>
-      <div class="steps-cta rv"><a class="btn" href="#contato">Solicite uma avaliação</a></div>
+      <div class="cta-row rv"><a class="btn" href="#contato"><span>Solicite uma avaliação</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
     </div>
   </section>
 
-  <section class="sec field-seg" id="por-que">
-    <div class="wrap">
-      <div class="g sec-head">
+  <section class="sec sec-tone sec-round" id="por-que">
+    <div class="wrap split split-why">
+      <div class="why-intro">
+      <header class="head">
+        <p class="pill">Por que contar com a Elementar</p>
         <h2 class="rv">Equipe técnica que conhece a legislação e a realidade da mineração</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">O atendimento considera o porte da operação, o tipo de minério, a região e os desafios ambientais do empreendimento antes da definição do escopo.</p>
+      </header>
+        <div class="rv" style="--d:2"><a class="btn" href="#contato"><span>Fale com um especialista</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
       </div>
-      <ul class="why" style="--cols:3">
-        <li class="rv" style="--d:0"><h3>Atendimento técnico especializado</h3><p>Equipe experiente e atualizada com a legislação ambiental e a realidade do setor de mineração.</p></li>
-        <li class="rv" style="--d:1"><h3>Soluções conforme o projeto</h3><p>As análises consideram o porte da operação, o tipo de minério e as particularidades da região.</p></li>
-        <li class="rv" style="--d:2"><h3>Apoio em processos e documentações</h3><p>Da análise inicial às entregas previstas, com acompanhamento técnico das etapas, documentos e exigências.</p></li>
-        <li class="rv" style="--d:0"><h3>Assessoria junto à ANM e aos órgãos ambientais</h3><p>Suporte nas tratativas, processos e solicitações relacionados à operação minerária.</p></li>
-        <li class="rv" style="--d:1"><h3>Organização, prevenção de riscos e segurança jurídica</h3><p>Mais controle sobre licenças, condicionantes, relatórios e monitoramentos ajuda a reduzir pendências que podem comprometer a continuidade da operação.</p></li>
-        <li class="why-cta rv" style="--d:2"><a class="btn btn-ink" href="#contato">Fale com um especialista</a></li>
+      <ul class="grid2 grid2-odd">
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3.500 3.500 0 0 1 0 7M21 20a6 6 0 0 0-4-5.600"/></svg></span><h3>Atendimento técnico especializado</h3><p>Equipe experiente e atualizada com a legislação ambiental e a realidade do setor de mineração.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.500"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span><h3>Soluções conforme o projeto</h3><p>As análises consideram o porte da operação, o tipo de minério e as particularidades da região.</p></li>
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><h3>Apoio em processos e documentações</h3><p>Da análise inicial às entregas previstas, com acompanhamento técnico das etapas, documentos e exigências.</p></li>
+        <li class="card tab rv" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>Assessoria junto à ANM e aos órgãos ambientais</h3><p>Suporte nas tratativas, processos e solicitações relacionados à operação minerária.</p></li>
+        <li class="card tab rv" style="--d:0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.500-3.200 8-8 9-4.800-1-8-4.500-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Organização, prevenção de riscos e segurança jurídica</h3><p>Mais controle sobre licenças, condicionantes, relatórios e monitoramentos ajuda a reduzir pendências que podem comprometer a continuidade da operação.</p></li>
       </ul>
-      
     </div>
   </section>
 
-  <section id="duvidas">
-    <div class="faq-head field-teal">
-      <div class="wrap">
-      <div class="g sec-head">
+  <section class="sec" id="duvidas">
+    <div class="wrap wrap-narrow">
+      <header class="head head-center">
+        <p class="pill">Podemos te ajudar?</p>
         <h2 class="rv">Dúvidas sobre licenciamento ambiental para mineração</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Os estudos e processos necessários dependem da atividade, do porte, da localização e da situação ambiental atual do empreendimento.</p>
-      </div>
+      </header>
+      <div class="faq">
+        <details class="card rv" open><summary><h3>Quais estudos a minha operação precisa?</h3><i aria-hidden="true"></i></summary><p>A definição depende do enquadramento e das características do empreendimento. EIA/RIMA, RCA e PCA estão entre os estudos que podem ser exigidos, além de outros documentos técnicos conforme o processo.</p></details>
+        <details class="card rv" open><summary><h3>Quanto tempo leva um licenciamento de mineração?</h3><i aria-hidden="true"></i></summary><p>O prazo depende da complexidade da operação, dos estudos necessários, da documentação apresentada e do tempo de análise dos órgãos competentes. Prazos e aprovações não podem ser garantidos.</p></details>
+        <details class="card rv"><summary><h3>Vocês fazem o PRAD?</h3><i aria-hidden="true"></i></summary><p>Sim. A Elementar atua na elaboração e no acompanhamento do Plano de Recuperação de Áreas Degradadas e pode prestar suporte em demandas de compensação ambiental relacionadas ao empreendimento.</p></details>
+        <details class="card rv"><summary><h3>Como funciona o atendimento a condicionantes?</h3><i aria-hidden="true"></i></summary><p>A equipe acompanha o cumprimento das obrigações previstas nas licenças e autorizações, incluindo prazos, monitoramentos, evidências e relatórios, conforme o escopo contratado.</p></details>
+        <details class="card rv"><summary><h3>Atuam junto à ANM?</h3><i aria-hidden="true"></i></summary><p>Sim. A Elementar presta suporte técnico em processos e tratativas com a ANM e demais órgãos ambientais, incluindo orientação sobre normas, documentos e exigências aplicáveis.</p></details>
       </div>
     </div>
-    <dl class="faq">
-      <div><div class="wrap g rv"><dt>Quais estudos a minha operação precisa?</dt><dd>A definição depende do enquadramento e das características do empreendimento. EIA/RIMA, RCA e PCA estão entre os estudos que podem ser exigidos, além de outros documentos técnicos conforme o processo.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Quanto tempo leva um licenciamento de mineração?</dt><dd>O prazo depende da complexidade da operação, dos estudos necessários, da documentação apresentada e do tempo de análise dos órgãos competentes. Prazos e aprovações não podem ser garantidos.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Vocês fazem o PRAD?</dt><dd>Sim. A Elementar atua na elaboração e no acompanhamento do Plano de Recuperação de Áreas Degradadas e pode prestar suporte em demandas de compensação ambiental relacionadas ao empreendimento.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Como funciona o atendimento a condicionantes?</dt><dd>A equipe acompanha o cumprimento das obrigações previstas nas licenças e autorizações, incluindo prazos, monitoramentos, evidências e relatórios, conforme o escopo contratado.</dd></div></div>
-      <div><div class="wrap g rv"><dt>Atuam junto à ANM?</dt><dd>Sim. A Elementar presta suporte técnico em processos e tratativas com a ANM e demais órgãos ambientais, incluindo orientação sobre normas, documentos e exigências aplicáveis.</dd></div></div>
-    </dl>
   </section>
 
-  <section class="sec field-teal" id="contato">
-    <div class="wrap g final">
-      <h2 class="rv">Fortaleça sua operação com mais segurança ambiental</h2>
-      <div class="final-text">
+  <section class="final" id="contato">
+    <div class="wrap">
+      <div class="card final-card">
+        <div class="final-text">
+      <header class="head">
+        <p class="pill">Avaliação ambiental da operação</p>
+        <h2 class="rv">Fortaleça sua operação com mais segurança ambiental</h2>
+        <span class="rule" aria-hidden="true"></span>
         <p class="lede rv" style="--d:1">Se existe uma licença para renovar, um estudo a elaborar, uma área que precisa de recuperação ou uma exigência da ANM ou de órgão ambiental em andamento, apresente a situação para uma avaliação inicial.</p>
-        <div class="rv" style="--d:2"><a class="btn" href="#form-final">Solicite uma avaliação</a></div>
-        <div class="final-photo rv" style="--d:3"><img class="cover" src="../assets/licenciamento-ambiental.webp" alt="Equipe da Elementar Soluções Ambientais" width="530" height="531" loading="lazy" decoding="async"></div>
-      </div>
-      <div class="form form-paper rv" id="form-final">
+      </header>
+          <div class="rv" style="--d:2"><a class="btn" href="#form-final"><span>Solicite uma avaliação</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
+          <ul class="contacts rv" style="--d:3">
+            <li><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></span><a href="tel:+556232429208">(62) 3242-9208</a></li>
+            <li><span class="ico ico-sm" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><a href="mailto:comercial@elementarambiental.com">comercial@elementarambiental.com</a></li>
+          </ul>
+        </div>
+        <div class="form card tab rv" id="form-final">
         
         <form data-wa="Olá! Preciso de apoio ambiental para uma operação de mineração. [MIN]" aria-label="Conte o que sua operação precisa resolver" novalidate>
           <div><label for="form-final-nome">Nome</label><input id="form-final-nome" name="nome" type="text" autocomplete="name" required></div>
@@ -231,30 +242,24 @@
               <label class="chip"><input type="radio" name="grupo-1" value="Outro" required><span>Outro</span></label>
             </div>
           </fieldset>
-          <button class="btn full" type="submit">Enviar e continuar no WhatsApp</button>
+          <button class="btn full" type="submit"><span>Enviar e continuar no WhatsApp</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
           <p class="form-ok" role="status" hidden>Abrimos o WhatsApp em uma nova aba para você continuar a conversa.</p>
           
         </form>
       </div>
+      </div>
     </div>
+    <footer class="foot wrap">
+      <div class="foot-grid">
+        <div><img src="../assets/logo-elementar-branca.svg" alt="Elementar Soluções Ambientais" width="2081" height="512" loading="lazy"></div>
+        <p><strong>Elementar Soluções Ambientais</strong>CNPJ 35.085.912/0001-98<br><a href="mailto:comercial@elementarambiental.com">comercial@elementarambiental.com</a><br><a href="tel:+556232429208">(62) 3242-9208</a></p>
+        <p><strong>Endereço:</strong>Rua 03, número 800, Edifício Office Tower, salas 104/105<br>CEP 74115-050, Setor Oeste, Goiânia, Goiás</p>
+      </div>
+      <p class="foot-notice"><strong>Informação importante</strong>A Elementar é uma consultoria ambiental privada e independente, sem vínculo com órgãos públicos. Prazos, licenças e aprovações dependem da análise dos órgãos competentes e não são garantidos.</p>
+      <p class="foot-credits">Fotografias provisórias do protótipo: Calistemon, CC BY-SA 4.0 · Neil Theasby, CC BY-SA 2.0.</p>
+    </footer>
   </section>
 </main>
-
-<footer class="foot">
-  <div class="wrap">
-    <div class="g foot-top">
-      <div class="foot-logo"><img src="../assets/logo-elementar-branca.svg" alt="Elementar Soluções Ambientais" width="2081" height="512" loading="lazy"></div>
-      <p class="foot-col"><strong>Elementar Soluções Ambientais</strong>CNPJ 35.085.912/0001-98</p>
-      <p class="foot-col"><strong>Endereço:</strong>Rua 03, número 800, Edifício Office Tower, salas 104/105<br>CEP 74115-050, Setor Oeste, Goiânia, Goiás</p>
-    </div>
-    <a class="foot-tel" href="tel:+556232429208">(62) 3242-9208</a>
-    <a class="foot-mail" href="mailto:comercial@elementarambiental.com">comercial@elementarambiental.com</a>
-    <div class="g foot-notice">
-      <div><strong>Informação importante</strong>A Elementar é uma consultoria ambiental privada e independente, sem vínculo com órgãos públicos. Prazos, licenças e aprovações dependem da análise dos órgãos competentes e não são garantidos.</div>
-      <p>Fotografias provisórias do protótipo: Calistemon, CC BY-SA 4.0 · Derek Harper, CC BY-SA 2.0 · Calistemon, CC BY-SA 4.0 · VitorAraujoSilva, CC BY-SA 4.0 · Rob and Stephanie Levy from Townsville, Australia, CC BY 2.0 · Neil Theasby, CC BY-SA 2.0.</p>
-    </div>
-  </div>
-</footer>
-<script src="../assets/main.js" defer></script>
+<script src="../assets/main.js?v=2" defer></script>
 </body>
 </html>

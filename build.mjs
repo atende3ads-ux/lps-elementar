@@ -24,7 +24,8 @@ const FIGURES = [
   ["+1.000", "empresas atendidas"],
   ["+3.000", "estudos e regularizações ambientais realizados"],
 ];
-const FIGURES_TODO = "Números do site institucional da Elementar. Validar com o cliente";
+// Números validados pelo cliente em 11/12/2026.
+const FIGURES_TODO = "";
 
 // Origem das fotos (provisórias, para o protótipo).
 const SRC = {
@@ -94,7 +95,6 @@ const PAGES = [
         h2: "Indústrias que já contaram com a Elementar",
         text: "Atuamos na regularização e gestão ambiental de operações industriais, com experiência em licenciamento, resíduos, efluentes, emissões, outorgas, monitoramentos e atendimento a condicionantes em Goiás.",
         clients: ["Sakura", "Topázio"],
-        clientsTodo: "Inserir logos",
         figures: FIGURES,
         figuresTodo: FIGURES_TODO,
       },
@@ -694,7 +694,11 @@ ${p.sections.map((s) => SECTIONS[s.type](s, p)).join("\n")}
 for (const p of PAGES) {
   mkdirSync(join(ROOT, p.slug), { recursive: true });
   // A LP de Indústria usa o layout v2 (em aprovação); as outras seguem no layout anterior.
-  const V2 = { industria: ["ind-linha", "ind-efluentes", "ind-tanques", "ind-galpao"] };
+  const V2 = {
+    industria: ["ind-linha", "ind-efluentes", "ind-tanques", "ind-galpao"],
+    rural: ["rur-entardecer", "rur-pivo"],
+    mineracao: ["min-caminhao", "min-pedreira"],
+  };
   const html = V2[p.slug]
     ? pageV2(p, { esc, FOOTER, credits: V2[p.slug].map(creditOf).filter(Boolean).join(" · ") })
     : page(p);

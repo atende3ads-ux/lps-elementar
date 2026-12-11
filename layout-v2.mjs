@@ -24,6 +24,12 @@ const I = {
   pin: '<path d="M12 21s7-6.200 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/>',
   factory: '<path d="M3 20V10l6 4v-4l6 4V5h4v15z"/><path d="M2 20h20"/>',
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  leaf: '<path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14"/><path d="M5 19c3-5 6-8 10-10"/>',
+  tree: '<path d="M12 21v-6M12 4l4 7h-2l3 4H7l3-4H8z"/>',
+  map: '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
+  bank: '<path d="M3 9l9-5 9 5M5 9v9M9.500 9v9M14.500 9v9M19 9v9M3 20h18"/>',
+  mountain: '<path d="M3 19l6-10 4 6 2-3 6 7z"/>',
+  flask: '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.800 3h10.400a2 2 0 0 0 1.800-3l-5-9V3"/><path d="M7.500 15h9"/>',
   check: '<path d="M5 12.500l4.500 4.500L19 7.500"/>',
 };
 
@@ -53,6 +59,51 @@ const META = {
       services: ["ind-efluentes", "Tanque circular de uma estação de tratamento de efluentes"],
       care: [["ind-tanques", "Tanques de armazenamento industriais"], ["ind-galpao", "Interior de um galpão industrial"]],
     },
+    logos: { Sakura: "sakura.png", "Topázio": "topazio.png" },
+  },
+  rural: {
+    heroIcon: "leaf",
+    heroPhoto: ["rur-entardecer", "Campo cultivado ao entardecer"],
+    nav: [["#servicos", "Como podemos ajudar"], ["#como-funciona", "Como funciona"], ["#duvidas", "Dúvidas frequentes"]],
+    labels: {
+      duo: "Duas situações que pedem resposta",
+      signals: "Sinais de atenção na sua propriedade",
+      services: "Como podemos ajudar",
+      steps: "Como funciona",
+      why: "Por que contar com a Elementar?",
+      proof: "Experiência com imóveis rurais",
+      faq: "Dúvidas frequentes",
+      final: "Ficou na dúvida?",
+    },
+    icons: {
+      duo: ["alert", "bank"],
+      signals: ["map", "drop", "leaf", "tree", "alert", "folder"],
+      services: ["map", "doc", "drop", "licence", "leaf", "tree", "flask"],
+      steps: ["chat", "search", "doc", "calendar"],
+      why: ["users", "target", "folder", "shield", "pin"],
+    },
+    photos: { services: ["rur-pivo", "Pivô central de irrigação sobre uma lavoura"] },
+  },
+  mineracao: {
+    heroIcon: "mountain",
+    heroPhoto: ["min-caminhao", "Caminhão fora de estrada em uma mina a céu aberto"],
+    nav: [["#servicos", "Como podemos ajudar"], ["#como-funciona", "Como funciona"], ["#por-que", "Por que contar com a Elementar"]],
+    labels: {
+      proof: "Experiência com operações minerárias",
+      signals: "Sinais de atenção na sua operação",
+      services: "Como podemos ajudar",
+      steps: "Como funciona",
+      why: "Por que contar com a Elementar",
+      faq: "Podemos te ajudar?",
+      final: "Avaliação ambiental da operação",
+    },
+    icons: {
+      signals: ["alert", "list", "wind", "mountain", "gauge", "doc"],
+      services: ["licence", "flask", "wind", "tree", "list", "chat"],
+      steps: ["chat", "search", "doc", "calendar"],
+      why: ["users", "target", "folder", "chat", "shield"],
+    },
+    photos: { services: ["min-pedreira", "Escavadeira no fundo de uma pedreira de calcário"] },
   },
 };
 
@@ -102,29 +153,45 @@ export function pageV2(p, { esc, FOOTER, credits }) {
   };
 
   const S = {
-    proof: (s) => `
-  <section class="sec sec-tone" id="experiencia">
+    duo: (s, cls) => `
+  <section class="${cls}" id="situacoes">
+    <div class="wrap">${head(s, m.labels.duo)}
+      <ul class="grid2 duo">
+        ${s.items.map(([t, d, c], i) => `<li class="card tab rv" style="--d:${i}">${ico(m.icons.duo[i])}<h3>${esc(t)}</h3><p>${esc(d)}</p>${btn(c)}</li>`).join("\n        ")}
+      </ul>
+    </div>
+  </section>`,
+
+    proof: (s, cls) => `
+  <section class="${cls}" id="experiencia">
     <div class="wrap split">
       <div>${head(s, m.labels.proof, { center: false })}
         ${
           s.clients
             ? `<div class="clients rv" style="--d:2">
           ${s.clientsLabel ? `<p class="clients-label">${esc(s.clientsLabel)}</p>` : ""}
-          ${s.clients.map((c) => `<span class="client">${esc(c)}</span>`).join("")}
-          <span class="todo">${esc(s.clientsTodo)}</span>
+          ${s.clients
+            .map((c) =>
+              m.logos?.[c]
+                ? `<span class="client client-logo"><img src="../assets/clientes/${m.logos[c]}" alt="${esc(c)}" width="310" height="155" loading="lazy"></span>`
+                : `<span class="client">${esc(c)}</span>`
+            )
+            .join("")}
+          ${s.clientsTodo ? `<span class="todo">${esc(s.clientsTodo)}</span>` : ""}
         </div>`
             : ""
         }
       </div>
       <div class="stats">
+        ${s.figuresLabel ? `<p class="stats-label">${esc(s.figuresLabel)}</p>` : ""}
         ${s.figures.map(([n, f], i) => `<p class="stat card rv" style="--d:${i}"><b>${esc(n)}</b><span>${esc(f)}</span></p>`).join("\n        ")}
-        <span class="todo">${esc(s.figuresTodo)}</span>
+        ${s.figuresTodo ? `<span class="todo">${esc(s.figuresTodo)}</span>` : ""}
       </div>
     </div>
   </section>`,
 
-    signals: (s) => `
-  <section class="sec" id="sinais">
+    signals: (s, cls) => `
+  <section class="${cls}" id="sinais">
     <div class="wrap">${head(s, m.labels.signals)}
       <ul class="grid3">
         ${s.items.map(([t, d], i) => `<li class="card tab rv" style="--d:${i % 3}">${ico(m.icons.signals[i])}<h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join("\n        ")}
@@ -133,8 +200,8 @@ export function pageV2(p, { esc, FOOTER, credits }) {
     </div>
   </section>`,
 
-    services: (s) => `
-  <section class="sec sec-tone sec-round" id="servicos">
+    services: (s, cls) => `
+  <section class="${cls} sec-round" id="servicos">
     <div class="wrap">${head(s, m.labels.services)}
       <div class="services">
         <div class="services-photo rv">${img(m.photos.services)}</div>
@@ -146,8 +213,8 @@ export function pageV2(p, { esc, FOOTER, credits }) {
     </div>
   </section>`,
 
-    care: (s) => `
-  <section class="sec" id="assessoria">
+    care: (s, cls) => `
+  <section class="${cls}" id="assessoria">
     <div class="wrap">
       <div class="card care">
         <div class="care-text">${head(s, m.labels.care, { center: false })}
@@ -163,8 +230,8 @@ export function pageV2(p, { esc, FOOTER, credits }) {
     </div>
   </section>`,
 
-    steps: (s) => `
-  <section class="sec" id="como-funciona" style="padding-top:0">
+    steps: (s, cls) => `
+  <section class="${cls}" id="como-funciona">
     <div class="wrap">${head(s, m.labels.steps)}
       <ol class="steps">
         ${s.items
@@ -175,20 +242,20 @@ export function pageV2(p, { esc, FOOTER, credits }) {
     </div>
   </section>`,
 
-    why: (s) => `
-  <section class="sec sec-tone sec-round" id="por-que">
+    why: (s, cls) => `
+  <section class="${cls} sec-round" id="por-que">
     <div class="wrap split split-why">
       <div class="why-intro">${head(s, m.labels.why, { center: false })}
         <div class="rv" style="--d:2">${btn(s.cta)}</div>
       </div>
-      <ul class="grid2">
+      <ul class="grid2${s.items.length % 2 ? " grid2-odd" : ""}">
         ${s.items.map(([t, d], i) => `<li class="card tab rv" style="--d:${i % 2}">${ico(m.icons.why[i])}<h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join("\n        ")}
       </ul>
     </div>
   </section>`,
 
-    faq: (s) => `
-  <section class="sec" id="duvidas">
+    faq: (s, cls) => `
+  <section class="${cls}" id="duvidas">
     <div class="wrap wrap-narrow">${head(s, m.labels.faq)}
       <div class="faq">
         ${s.items.map(([q, a], i) => `<details class="card rv"${i < 2 ? " open" : ""}><summary><h3>${esc(q)}</h3><i aria-hidden="true"></i></summary><p>${esc(a)}</p></details>`).join("\n        ")}
@@ -196,6 +263,18 @@ export function pageV2(p, { esc, FOOTER, credits }) {
     </div>
   </section>`,
   };
+
+  // Fundo alternado: duas seções claras seguidas se juntam; duas de tom seguidas, a segunda vira clara.
+  const TONE = { proof: true, duo: true, services: true, why: true };
+  let prevTone = false;
+  const sections = p.sections
+    .map((s) => {
+      const tone = !!TONE[s.type] && !prevTone;
+      const cls = tone ? "sec sec-tone" : `sec${prevTone ? "" : " sec-join"}`;
+      prevTone = tone;
+      return S[s.type](s, cls);
+    })
+    .join("\n");
 
   return `<!doctype html>
 <html lang="pt-BR" data-seg="${p.slug}">
@@ -209,7 +288,7 @@ export function pageV2(p, { esc, FOOTER, credits }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/v2.css?v=1">
+<link rel="stylesheet" href="../assets/v2.css?v=2">
 </head>
 <body>
 <header class="top">
@@ -239,7 +318,7 @@ export function pageV2(p, { esc, FOOTER, credits }) {
       ${form("form-hero")}
     </div>
   </section>
-${p.sections.map((s) => S[s.type](s)).join("\n")}
+${sections}
 
   <section class="final" id="contato">
     <div class="wrap">

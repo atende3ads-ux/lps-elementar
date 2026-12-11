@@ -11,13 +11,10 @@ Protótipos para aprovação das três landing pages por segmento da Elementar, 
 
 As páginas têm `noindex, nofollow` e não aparecem em buscadores.
 
-## Layout em aprovação
-
-A LP de Indústria está no layout novo (`layout-v2.mjs` e `assets/v2.css`, fonte Figtree). Rural e Mineração seguem no layout anterior até a aprovação; depois o novo vale para as três.
-
 ## Estrutura
 
-- `build.mjs`: gera as três páginas e o índice. Para mudar texto, edite nele e rode `node build.mjs`.
+- `build.mjs`: conteúdo das três páginas e geração dos HTML. Para mudar texto, edite nele e rode `node build.mjs`.
+- `layout-v2.mjs` e `assets/v2.css`: layout das LPs (fonte Figtree), rótulos de seção, ícones e fotos por página.
 - `assets/styles.css` e `assets/main.js`: estilos e comportamento compartilhados.
 - `assets/fotos/`: fotografias provisórias, com origem e licença em `credits.json`.
 
@@ -25,5 +22,5 @@ A LP de Indústria está no layout novo (`layout-v2.mjs` e `assets/v2.css`, font
 
 - Confirmar o número de WhatsApp que recebe os leads (`assets/main.js`).
 - Ligar o formulário a um destino real; hoje ele só abre o WhatsApp.
-- Validar com o cliente os números de experiência (vieram do site institucional elementarambiental.com) e os nomes de clientes marcados em âmbar.
+- Inserir os empreendimentos atendidos na LP de Mineração (marcado em âmbar).
 - Trocar as fotografias provisórias.
